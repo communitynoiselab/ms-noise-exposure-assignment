@@ -1,0 +1,9 @@
+Layer,BSA count (range over versions),Specifications,Inside BSA range,"Median difference from BSA point, pp","Median difference from BSA facade, pp","Difference range (point), pp"
+Road 2022,"11,239 (7,209 to 34,953)",24,1,+1.20,+0.39,-0.38 to +16.19
+Rail 2022,"15,536 (13,707 to 22,138)",24,3,-0.10,-0.32,-0.52 to +0.35
+Aviation 2022,"19,476 (19,234 to 20,051)",24,2,-0.05,-0.07,-0.66 to +0.19
+All modes 2022,"50,388 (45,093 to 82,383)",24,1,+0.69,-0.39,-1.70 to +6.55
+Road 2020,"10,578 (6,836 to 35,535)",24,1,+1.23,+0.39,-0.36 to +17.54
+Rail 2020,"15,993 (14,152 to 22,707)",24,2,-0.12,-0.34,-0.54 to +0.37
+Aviation 2020,"19,232 (18,999 to 19,690)",24,0,-0.01,-0.03,-0.65 to +0.20
+All modes 2020,"49,843 (44,870 to 82,684)",24,1,+1.22,+0.11,-1.68 to +7.16

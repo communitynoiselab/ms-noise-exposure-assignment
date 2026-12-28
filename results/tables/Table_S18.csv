@@ -1,0 +1,13 @@
+panel,Units,Estimand,Choices,Kendall tau-b,Expected top-decile agreement,RBO,"BSA noise floor: tau-b, 5th percentile","BSA noise floor: top-decile, 5th percentile"
+Road 2022,Tracts,Mean dB above 45,3,0.38 to 0.91,0.40 to 0.90,0.391 to 0.861,0.62,0.60
+Road 2022,Tracts,Share at or above 55 dB,3,0.27 to 0.90,0.32 to 0.91,0.254 to 0.844,0.52,0.51
+Road 2022,Tracts,Unit mean (same floor as BSA),36,0.19 to 0.98,0.17 to 0.97,0.069 to 0.940,"",""
+Road 2022,Counties,Mean dB above 45,3,0.16 to 0.92,0.00 to 0.78,0.114 to 0.872,0.59,0.44
+Road 2022,Counties,Share at or above 55 dB,3,0.07 to 0.91,0.00 to 0.78,0.062 to 0.892,0.52,0.44
+Road 2022,Counties,Unit mean (same floor as BSA),36,-0.11 to 1.00,0.00 to 1.00,0.047 to 0.956,"",""
+All modes 2022,Tracts,Mean dB above 45,3,0.56 to 0.96,0.67 to 0.99,0.759 to 0.986,0.82,0.94
+All modes 2022,Tracts,Share at or above 55 dB,3,0.41 to 0.92,0.49 to 0.94,0.609 to 0.951,0.66,0.75
+All modes 2022,Tracts,Unit mean (same floor as BSA),36,0.33 to 0.99,0.30 to 1.00,0.239 to 0.990,"",""
+All modes 2022,Counties,Mean dB above 45,3,0.53 to 0.97,0.33 to 1.00,0.423 to 0.998,0.86,1.00
+All modes 2022,Counties,Share at or above 55 dB,3,0.39 to 0.94,0.33 to 1.00,0.391 to 0.975,0.72,0.76
+All modes 2022,Counties,Unit mean (same floor as BSA),36,0.19 to 1.00,0.11 to 1.00,0.090 to 1.000,"",""

@@ -1,0 +1,9 @@
+Rule,DALYs (deterministic),12-parameter Monte Carlo median (95% interval),DALYs with attributable annoyance (95% interval)
+"Range across assignment rules ((a), (b), (c), 19 BSA versions exact and banded)","820 to 1,375","",""
+(a) Published Mississippi row (NTNEM input),"1,375","1,242 (726 to 2,014)","818 (415 to 1,300)"
+"(b) Block-group area share, NTNEM bands","1,352","1,221 (715 to 1,980)","806 (410 to 1,280)"
+"(c) Block-group area share, exact 1 dB","1,231","1,120 (650 to 1,828)","687 (351 to 1,134)"
+"(e) BSA point, NTNEM bands",974,"887 (502 to 1,465)",463 (214 to 811)
+"(d) BSA point, exact 1 dB",850,"780 (437 to 1,316)",342 (162 to 663)
+"(d) BSA facade, exact 1 dB","1,135","1,039 (589 to 1,731)",523 (253 to 947)
+"(d) any BSA version, exact 1 dB","","830 (460 to 1,428)",""

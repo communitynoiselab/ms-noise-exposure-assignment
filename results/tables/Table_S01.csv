@@ -1,0 +1,37 @@
+panel,Method,At or above 45 dB,At or above 55 dB,At or above 65 dB,Residents unvalued (%)
+Road 2022,"BSA (building-sampled, point, reference shift)","96,896 [93,868 to 205,950]","11,239 [7,209 to 34,953]","1,077 [267 to 2,072]",0.0
+Road 2022,People even within block,"170,530 (1.76)","46,641 (4.15)","7,133 (6.63)",0.0
+Road 2022,"Block group, area share (NTNEM input)","174,242 (1.80)","58,105 (5.17)","14,503 (13.47)",0.0
+Road 2022,"Tract, area share","161,875 (1.67)","55,344 (4.92)","14,558 (13.52)",0.0
+Road 2022,"County, area share","68,409 (0.71)","24,156 (2.15)","6,817 (6.33)",0.0
+Road 2022,"Tract, arithmetic mean of mapped cells (Letellier 2023)","2,961,279 (30.56)","486,208 (43.26)",0 (0.00),0.0
+Road 2022,"County, arithmetic mean of mapped cells (Tong 2023)","2,961,279 (30.56)","185,314 (16.49)",0 (0.00),0.0
+Road 2022,"Block group, arithmetic mean, 45 dB floor (Ardakani 2026 unit)","2,961,279 (30.56)",0 (0.00),0 (0.00),0.0
+Road 2022,"Tract, people-weighted energy mean, censored floor","1,167,511 (12.05)","74,181 (6.60)","1,678 (1.56)",2.5
+Rail 2022,"BSA (building-sampled, point, reference shift)","184,181 [175,897 to 193,216]","15,536 [13,707 to 22,138]","2,476 [1,949 to 4,413]",0.0
+Rail 2022,People even within block,"186,232 (1.01)","22,948 (1.48)","4,587 (1.85)",0.0
+Rail 2022,"Block group, area share (NTNEM input)","167,349 (0.91)","25,981 (1.67)","5,305 (2.14)",0.0
+Rail 2022,"Tract, area share","146,386 (0.79)","23,446 (1.51)","4,812 (1.94)",0.0
+Rail 2022,"County, area share","45,219 (0.25)","9,318 (0.60)","2,048 (0.83)",0.0
+Rail 2022,"Tract, arithmetic mean of mapped cells (Letellier 2023)","1,676,565 (9.10)","4,521 (0.29)",0 (0.00),0.0
+Rail 2022,"County, arithmetic mean of mapped cells (Tong 2023)","2,716,516 (14.75)",0 (0.00),0 (0.00),0.0
+Rail 2022,"Block group, arithmetic mean, 45 dB floor (Ardakani 2026 unit)","2,961,279 (16.08)",991 (0.06),0 (0.00),0.0
+Rail 2022,"Tract, people-weighted energy mean, censored floor","","","",17.4
+Aviation 2022,"BSA (building-sampled, point, reference shift)","187,395 [183,487 to 190,187]","19,476 [19,234 to 20,051]",168 [154 to 253],0.0
+Aviation 2022,People even within block,"187,150 (1.00)","20,204 (1.04)",344 (2.05),0.0
+Aviation 2022,"Block group, area share (NTNEM input)","189,264 (1.01)","25,149 (1.29)","1,443 (8.59)",0.0
+Aviation 2022,"Tract, area share","181,415 (0.97)","24,628 (1.26)","1,612 (9.60)",0.0
+Aviation 2022,"County, area share","50,303 (0.27)","7,498 (0.38)","1,110 (6.61)",0.0
+Aviation 2022,"Tract, arithmetic mean of mapped cells (Letellier 2023)","544,351 (2.90)","15,648 (0.80)",79 (0.47),0.0
+Aviation 2022,"County, arithmetic mean of mapped cells (Tong 2023)","1,526,198 (8.14)",0 (0.00),0 (0.00),0.0
+Aviation 2022,"Block group, arithmetic mean, 45 dB floor (Ardakani 2026 unit)","2,961,279 (15.80)","18,000 (0.92)",79 (0.47),0.0
+Aviation 2022,"Tract, people-weighted energy mean, censored floor","","","",51.8
+All modes 2022,"BSA (building-sampled, point, reference shift)","485,499 [481,380 to 582,124]","50,388 [45,093 to 82,383]","4,518 [3,754 to 8,094]",0.0
+All modes 2022,People even within block,"541,099 (1.11)","92,945 (1.84)","12,166 (2.69)",0.0
+All modes 2022,"Block group, area share (NTNEM input)","516,845 (1.06)","111,197 (2.21)","21,453 (4.75)",0.0
+All modes 2022,"Tract, area share","476,863 (0.98)","105,172 (2.09)","21,186 (4.69)",0.0
+All modes 2022,"County, area share","161,043 (0.33)","41,282 (0.82)","10,034 (2.22)",0.0
+All modes 2022,"Tract, arithmetic mean of mapped cells (Letellier 2023)","2,961,279 (6.10)","183,832 (3.65)",79 (0.02),0.0
+All modes 2022,"County, arithmetic mean of mapped cells (Tong 2023)","2,961,279 (6.10)",0 (0.00),0 (0.00),0.0
+All modes 2022,"Block group, arithmetic mean, 45 dB floor (Ardakani 2026 unit)","2,961,279 (6.10)","26,308 (0.52)",79 (0.02),0.0
+All modes 2022,"Tract, people-weighted energy mean, censored floor","1,994,062 (4.11)","499,253 (9.91)","65,872 (14.58)",0.0

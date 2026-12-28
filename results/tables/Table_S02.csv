@@ -1,0 +1,37 @@
+panel,Method,At or above 45 dB,At or above 55 dB,At or above 65 dB,Residents unvalued (%)
+Road 2020,"BSA (building-sampled, point, reference shift)","95,686 [91,572 to 205,636]","10,578 [6,836 to 35,535]","1,111 [301 to 2,278]",0.0
+Road 2020,People even within block,"169,994 (1.78)","47,028 (4.45)","7,656 (6.89)",0.0
+Road 2020,"Block group, area share (NTNEM input)","173,213 (1.81)","57,607 (5.45)","14,570 (13.12)",0.0
+Road 2020,"Tract, area share","160,677 (1.68)","54,662 (5.17)","14,601 (13.15)",0.0
+Road 2020,"County, area share","67,537 (0.71)","23,592 (2.23)","6,715 (6.05)",0.0
+Road 2020,"Tract, arithmetic mean of mapped cells (Letellier 2023)","2,961,278 (30.95)","523,899 (49.53)",0 (0.00),0.0
+Road 2020,"County, arithmetic mean of mapped cells (Tong 2023)","2,961,278 (30.95)","185,314 (17.52)",0 (0.00),0.0
+Road 2020,"Block group, arithmetic mean, 45 dB floor (Ardakani 2026 unit)","2,961,278 (30.95)",0 (0.00),0 (0.00),0.0
+Road 2020,"Tract, people-weighted energy mean, censored floor","1,230,553 (12.86)","65,943 (6.23)","1,678 (1.51)",0.0
+Rail 2020,"BSA (building-sampled, point, reference shift)","198,855 [189,988 to 208,198]","15,993 [14,152 to 22,707]","2,520 [1,963 to 4,482]",0.0
+Rail 2020,People even within block,"200,535 (1.01)","23,258 (1.45)","4,711 (1.87)",0.0
+Rail 2020,"Block group, area share (NTNEM input)","180,393 (0.91)","26,824 (1.68)","5,616 (2.23)",0.0
+Rail 2020,"Tract, area share","158,777 (0.80)","24,414 (1.53)","5,131 (2.04)",0.0
+Rail 2020,"County, area share","48,162 (0.24)","9,646 (0.60)","2,153 (0.85)",0.0
+Rail 2020,"Tract, arithmetic mean of mapped cells (Letellier 2023)","1,686,506 (8.48)","4,521 (0.28)",0 (0.00),0.0
+Rail 2020,"County, arithmetic mean of mapped cells (Tong 2023)","2,750,939 (13.83)",0 (0.00),0 (0.00),0.0
+Rail 2020,"Block group, arithmetic mean, 45 dB floor (Ardakani 2026 unit)","2,961,279 (14.89)",991 (0.06),0 (0.00),0.0
+Rail 2020,"Tract, people-weighted energy mean, censored floor","","","",18.1
+Aviation 2020,"BSA (building-sampled, point, reference shift)","194,170 [190,838 to 196,128]","19,232 [18,999 to 19,690]",251 [198 to 338],0.0
+Aviation 2020,People even within block,"193,911 (1.00)","20,106 (1.05)",484 (1.93),0.0
+Aviation 2020,"Block group, area share (NTNEM input)","193,774 (1.00)","25,130 (1.31)","1,555 (6.20)",0.0
+Aviation 2020,"Tract, area share","188,132 (0.97)","24,652 (1.28)","1,652 (6.59)",0.0
+Aviation 2020,"County, area share","51,714 (0.27)","7,554 (0.39)","1,258 (5.02)",0.0
+Aviation 2020,"Tract, arithmetic mean of mapped cells (Letellier 2023)","526,600 (2.71)","18,262 (0.95)",79 (0.32),0.0
+Aviation 2020,"County, arithmetic mean of mapped cells (Tong 2023)","1,548,998 (7.98)",0 (0.00),0 (0.00),0.0
+Aviation 2020,"Block group, arithmetic mean, 45 dB floor (Ardakani 2026 unit)","2,888,326 (14.88)","18,820 (0.98)",79 (0.32),0.0
+Aviation 2020,"Tract, people-weighted energy mean, censored floor","","","",46.4
+All modes 2020,"BSA (building-sampled, point, reference shift)","506,296 [503,065 to 602,588]","49,843 [44,870 to 82,684]","4,758 [3,961 to 8,470]",0.0
+All modes 2020,People even within block,"561,458 (1.11)","93,853 (1.88)","13,243 (2.78)",0.0
+All modes 2020,"Block group, area share (NTNEM input)","532,208 (1.05)","111,647 (2.24)","21,802 (4.58)",0.0
+All modes 2020,"Tract, area share","493,298 (0.97)","105,593 (2.12)","21,455 (4.51)",0.0
+All modes 2020,"County, area share","163,857 (0.32)","40,909 (0.82)","10,115 (2.13)",0.0
+All modes 2020,"Tract, arithmetic mean of mapped cells (Letellier 2023)","2,961,279 (5.85)","180,466 (3.62)",79 (0.02),0.0
+All modes 2020,"County, arithmetic mean of mapped cells (Tong 2023)","2,961,279 (5.85)",0 (0.00),0 (0.00),0.0
+All modes 2020,"Block group, arithmetic mean, 45 dB floor (Ardakani 2026 unit)","2,961,279 (5.85)","29,993 (0.60)",79 (0.02),0.0
+All modes 2020,"Tract, people-weighted energy mean, censored floor","2,034,077 (4.02)","508,892 (10.21)","62,551 (13.15)",0.0

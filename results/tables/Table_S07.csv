@@ -1,0 +1,9 @@
+panel,Input,Highly annoyed residents,Highly sleep-disturbed residents,Road IHD attributable fraction
+All modes 2022,"Block group, exact 1 dB",1.10 (0.98 to 1.24),1.17 (0.98 to 1.42),1.26 (0.99 to 2.04)
+All modes 2022,NTNEM bands (block group),1.15 (0.85 to 1.51),1.19 (0.70 to 2.04),1.35 (0.77 to 3.29)
+All modes 2020,"Block group, exact 1 dB",1.09 (0.98 to 1.21),1.15 (0.98 to 1.41),1.25 (0.98 to 2.02)
+All modes 2020,NTNEM bands (block group),1.15 (0.86 to 1.50),1.20 (0.69 to 2.12),1.37 (0.80 to 3.31)
+Sum of modes 2022,"Block group, exact 1 dB",1.11 (1.01 to 1.22),1.10 (1.01 to 1.18),1.86 (1.05 to 4.49)
+Sum of modes 2022,NTNEM bands (block group),1.16 (0.86 to 1.52),1.17 (0.70 to 1.65),2.00 (0.90 to 6.13)
+Sum of modes 2020,"Block group, exact 1 dB",1.10 (1.00 to 1.21),1.09 (1.00 to 1.17),1.89 (1.05 to 4.41)
+Sum of modes 2020,NTNEM bands (block group),1.16 (0.85 to 1.49),1.16 (0.71 to 1.61),1.98 (0.89 to 5.80)

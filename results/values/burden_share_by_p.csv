@@ -1,0 +1,55 @@
+layer,rule_b,rule_bsa,p_bsa,share_first_order
+combined_2020,(b) block-group bands,(d) BSA point,0.1,0.150671717576608
+combined_2020,(b) block-group bands,(d) BSA point,0.2,0.250096138979567
+combined_2020,(b) block-group bands,(d) BSA point,0.3,0.317132949257354
+combined_2020,(b) block-group bands,(d) BSA point,0.4,0.361113102184294
+combined_2020,(b) block-group bands,(d) BSA point,0.5,0.386374523588458
+combined_2020,(b) block-group bands,(d) BSA point,0.6,0.393785111796334
+combined_2020,(b) block-group bands,(d) BSA point,0.7,0.380504864391517
+combined_2020,(b) block-group bands,(d) BSA point,0.8,0.337319890330792
+combined_2020,(b) block-group bands,(d) BSA point,0.9,0.238881351525455
+combined_2020,(b) block-group bands,(d) BSA facade,0.1,0.0282599454603668
+combined_2020,(b) block-group bands,(d) BSA facade,0.2,0.0500516936181935
+combined_2020,(b) block-group bands,(d) BSA facade,0.3,0.0658581681967048
+combined_2020,(b) block-group bands,(d) BSA facade,0.4,0.0759338431364387
+combined_2020,(b) block-group bands,(d) BSA facade,0.5,0.0803181489201075
+combined_2020,(b) block-group bands,(d) BSA facade,0.6,0.0788281657511848
+combined_2020,(b) block-group bands,(d) BSA facade,0.7,0.0710281912681116
+combined_2020,(b) block-group bands,(d) BSA facade,0.8,0.0561689665979284
+combined_2020,(b) block-group bands,(d) BSA facade,0.9,0.0330818676617402
+combined_2020,(b) block-group bands,(d) any BSA version,0.1,0.118247289818616
+combined_2020,(b) block-group bands,(d) any BSA version,0.2,0.199316516541832
+combined_2020,(b) block-group bands,(d) any BSA version,0.3,0.254740042627617
+combined_2020,(b) block-group bands,(d) any BSA version,0.4,0.290558199833192
+combined_2020,(b) block-group bands,(d) any BSA version,0.5,0.309550446286082
+combined_2020,(b) block-group bands,(d) any BSA version,0.6,0.311992482103865
+combined_2020,(b) block-group bands,(d) any BSA version,0.7,0.295410251462015
+combined_2020,(b) block-group bands,(d) any BSA version,0.8,0.25296350582854
+combined_2020,(b) block-group bands,(d) any BSA version,0.9,0.168498683591148
+combined_2022,(b) block-group bands,(d) BSA point,0.1,0.155085111506094
+combined_2022,(b) block-group bands,(d) BSA point,0.2,0.256769073590519
+combined_2022,(b) block-group bands,(d) BSA point,0.3,0.325112877297764
+combined_2022,(b) block-group bands,(d) BSA point,0.4,0.369953026914076
+combined_2022,(b) block-group bands,(d) BSA point,0.5,0.395862439223262
+combined_2022,(b) block-group bands,(d) BSA point,0.6,0.403813335254147
+combined_2022,(b) block-group bands,(d) BSA point,0.7,0.390962790527961
+combined_2022,(b) block-group bands,(d) BSA point,0.8,0.347873716957065
+combined_2022,(b) block-group bands,(d) BSA point,0.9,0.248112607068369
+combined_2022,(b) block-group bands,(d) BSA facade,0.1,0.0294503749921621
+combined_2022,(b) block-group bands,(d) BSA facade,0.2,0.0521464481786376
+combined_2022,(b) block-group bands,(d) BSA facade,0.3,0.068614548103667
+combined_2022,(b) block-group bands,(d) BSA facade,0.4,0.079132992101241
+combined_2022,(b) block-group bands,(d) BSA facade,0.5,0.0837475317131712
+combined_2022,(b) block-group bands,(d) BSA facade,0.6,0.0822634459690171
+combined_2022,(b) block-group bands,(d) BSA facade,0.7,0.0742115084839813
+combined_2022,(b) block-group bands,(d) BSA facade,0.8,0.0587793720349939
+combined_2022,(b) block-group bands,(d) BSA facade,0.9,0.0346909447031076
+combined_2022,(b) block-group bands,(d) any BSA version,0.1,0.123589552004905
+combined_2022,(b) block-group bands,(d) any BSA version,0.2,0.207655757711921
+combined_2022,(b) block-group bands,(d) any BSA version,0.3,0.264885614922869
+combined_2022,(b) block-group bands,(d) any BSA version,0.4,0.301854859530979
+combined_2022,(b) block-group bands,(d) any BSA version,0.5,0.321595868469787
+combined_2022,(b) block-group bands,(d) any BSA version,0.6,0.324472424315983
+combined_2022,(b) block-group bands,(d) any BSA version,0.7,0.307939874202707
+combined_2022,(b) block-group bands,(d) any BSA version,0.8,0.264795280484735
+combined_2022,(b) block-group bands,(d) any BSA version,0.9,0.177679700275595

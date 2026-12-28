@@ -1,0 +1,5 @@
+panel,Threshold (dB),Area share,BSA [range over versions],Ratio,"Area share, without airport block groups","BSA, without","Ratio, without"
+Aviation 2022,55,"25,149","19,476 [19,234 to 20,051]",1.29,"22,536","18,158",1.24
+Aviation 2022,65,"1,443",168 [154 to 253],8.59,660,148,4.47
+Aviation 2020,55,"25,130","19,232 [18,999 to 19,690]",1.31,"22,348","17,744",1.26
+Aviation 2020,65,"1,555",251 [198 to 338],6.20,765,193,3.96

@@ -1,0 +1,1662 @@
+method,version,bin,value,layer
+land_km2,"",-1,121426.967379277,combined_2022
+land_km2,"",48,324.474063693017,combined_2022
+land_km2,"",49,278.539899824661,combined_2022
+land_km2,"",46,433.119352163503,combined_2022
+land_km2,"",47,376.137197643968,combined_2022
+land_km2,"",45,500.575008496816,combined_2022
+land_km2,"",50,256.337750284379,combined_2022
+land_km2,"",51,231.125148470629,combined_2022
+land_km2,"",52,197.03272905346,combined_2022
+land_km2,"",53,174.95495536278,combined_2022
+land_km2,"",54,152.428901020775,combined_2022
+land_km2,"",55,145.53126368576,combined_2022
+land_km2,"",56,124.058136817665,combined_2022
+land_km2,"",57,110.132561273212,combined_2022
+land_km2,"",58,91.3884639430325,combined_2022
+land_km2,"",60,65.2599609070525,combined_2022
+land_km2,"",61,56.9293154240147,combined_2022
+land_km2,"",63,41.9674673075193,combined_2022
+land_km2,"",59,77.5429066532487,combined_2022
+land_km2,"",62,50.3473269458173,combined_2022
+land_km2,"",64,34.7395436472595,combined_2022
+land_km2,"",65,32.5916606933611,combined_2022
+land_km2,"",69,24.1927089868379,combined_2022
+land_km2,"",66,32.5880999962489,combined_2022
+land_km2,"",67,31.9713326235284,combined_2022
+land_km2,"",68,25.0542845507867,combined_2022
+land_km2,"",70,18.5805000010125,combined_2022
+land_km2,"",71,13.5549000000632,combined_2022
+land_km2,"",72,10.044900002754,combined_2022
+land_km2,"",73,7.16017169320595,combined_2022
+land_km2,"",77,10.6578000018254,combined_2022
+land_km2,"",79,3.7169999993732,combined_2022
+land_km2,"",75,13.1337000001633,combined_2022
+land_km2,"",76,9.14102715885704,combined_2022
+land_km2,"",74,11.6891999963469,combined_2022
+land_km2,"",78,7.05585654927284,combined_2022
+land_km2,"",80,1.7361000004891,combined_2022
+land_km2,"",81,1.20420000033594,combined_2022
+land_km2,"",88,0.331199999978433,combined_2022
+land_km2,"",89,0.209699999812599,combined_2022
+land_km2,"",107,0.0108000000270316,combined_2022
+land_km2,"",87,0.399600000238748,combined_2022
+land_km2,"",85,0.609299999617232,combined_2022
+land_km2,"",82,0.947699999754129,combined_2022
+land_km2,"",83,0.696599999769992,combined_2022
+land_km2,"",84,0.571500000078961,combined_2022
+land_km2,"",86,0.348299999790463,combined_2022
+land_km2,"",105,0.0242999999275489,combined_2022
+land_km2,"",96,0.144899999963329,combined_2022
+land_km2,"",93,0.166499999801181,combined_2022
+land_km2,"",100,0.0468000000844313,combined_2022
+land_km2,"",92,0.192600000060212,combined_2022
+land_km2,"",97,0.0720000000227359,combined_2022
+land_km2,"",98,0.058499999957953,combined_2022
+land_km2,"",102,0.0107999999059131,combined_2022
+land_km2,"",91,0.184500000092869,combined_2022
+land_km2,"",90,0.278100000085384,combined_2022
+land_km2,"",103,0.015300000008801,combined_2022
+land_km2,"",95,0.126000000030353,combined_2022
+land_km2,"",94,0.117899999925335,combined_2022
+land_km2,"",99,0.121499999981586,combined_2022
+land_km2,"",104,0.012600000035204,combined_2022
+land_km2,"",117,0.000899999994970858,combined_2022
+land_km2,"",101,0.0297000000442145,combined_2022
+land_km2,"",106,0.0053999999480322,combined_2022
+land_km2,"",110,0.0170999999228865,combined_2022
+land_km2,"",115,0.00180000001341104,combined_2022
+land_km2,"",108,0.0116999999875319,combined_2022
+land_km2,"",109,0.00180000001844019,combined_2022
+land_km2,"",121,0.00089999997317791,combined_2022
+land_km2,"",114,0.00090000002682209,combined_2022
+land_km2,"",112,0.00539999995138496,combined_2022
+land_km2,"",116,0.00269999996311963,combined_2022
+land_km2,"",119,0.00719999998491258,combined_2022
+land_km2,"",124,9e-04,combined_2022
+land_km2,"",118,9e-04,combined_2022
+land_km2,"",111,0.0018,combined_2022
+land_km2,"",120,9e-04,combined_2022
+land_km2,"",122,9e-04,combined_2022
+block_area,"",46,72455.2325230797,combined_2022
+block_area,"",47,62088.515627317,combined_2022
+block_area,"",48,53105.3992716621,combined_2022
+block_area,"",49,42873.8872228208,combined_2022
+block_area,"",50,35372.5740845419,combined_2022
+block_area,"",51,31629.1787151139,combined_2022
+block_area,"",52,26124.0518638386,combined_2022
+block_area,"",53,21373.2554261089,combined_2022
+block_area,"",54,18571.0809913211,combined_2022
+block_area,"",56,13717.7087395738,combined_2022
+block_area,"",57,11613.0422670111,combined_2022
+block_area,"",59,7687.94196912443,combined_2022
+block_area,"",60,6291.72485263689,combined_2022
+block_area,"",61,4997.08902805786,combined_2022
+block_area,"",63,3329.04936336852,combined_2022
+block_area,"",66,1864.41332128706,combined_2022
+block_area,"",67,1493.60602626106,combined_2022
+block_area,"",45,84560.8569567978,combined_2022
+block_area,"",55,16813.5568522788,combined_2022
+block_area,"",58,9836.68565189265,combined_2022
+block_area,"",62,4077.0552210307,combined_2022
+block_area,"",69,1003.81770199252,combined_2022
+block_area,"",-1,2420180.10735487,combined_2022
+block_area,"",65,2054.81755310503,combined_2022
+block_area,"",71,587.16489710238,combined_2022
+block_area,"",94,2.18445883706162,combined_2022
+block_area,"",73,337.279038246209,combined_2022
+block_area,"",75,299.390203566456,combined_2022
+block_area,"",76,310.43282461399,combined_2022
+block_area,"",68,1325.1695495315,combined_2022
+block_area,"",86,21.9560208932565,combined_2022
+block_area,"",93,8.89502152598817,combined_2022
+block_area,"",64,2414.88490225955,combined_2022
+block_area,"",70,717.573027855286,combined_2022
+block_area,"",79,166.082534494471,combined_2022
+block_area,"",82,49.7184701680332,combined_2022
+block_area,"",72,510.655282702814,combined_2022
+block_area,"",78,332.670004382538,combined_2022
+block_area,"",81,44.4313230607235,combined_2022
+block_area,"",77,292.138150231401,combined_2022
+block_area,"",90,7.70365303228609,combined_2022
+block_area,"",98,2.86191676369152,combined_2022
+block_area,"",80,118.801952296803,combined_2022
+block_area,"",74,379.350576429737,combined_2022
+block_area,"",84,18.557313581547,combined_2022
+block_area,"",83,61.5906041542738,combined_2022
+block_area,"",85,59.1271585018089,combined_2022
+block_area,"",87,16.1139264885086,combined_2022
+block_area,"",89,6.02894785575537,combined_2022
+block_area,"",99,2.22618530660278,combined_2022
+block_area,"",91,3.66169299763787,combined_2022
+block_area,"",88,21.361454901213,combined_2022
+block_area,"",95,8.12646393100398,combined_2022
+block_area,"",104,0.848251483473545,combined_2022
+block_area,"",92,8.72159132952908,combined_2022
+block_area,"",96,10.0492328942657,combined_2022
+block_area,"",108,0.0579525525455064,combined_2022
+block_area,"",107,1.16357562604188,combined_2022
+block_area,"",102,0.223025829156595,combined_2022
+block_area,"",101,0.823924130739556,combined_2022
+block_area,"",100,7.34142639814151,combined_2022
+block_area,"",119,0.0842335948988447,combined_2022
+block_area,"",124,0.00871685518846662,combined_2022
+block_area,"",122,0.0169386224071086,combined_2022
+block_area,"",115,0.0134675619042666,combined_2022
+block_area,"",97,0.865904715624827,combined_2022
+block_area,"",109,0.0165508260617003,combined_2022
+block_area,"",117,0.036406165280545,combined_2022
+block_area,"",106,0.424717852436042,combined_2022
+block_area,"",112,0.024721277408046,combined_2022
+block_area,"",105,0.500009183165278,combined_2022
+block_area,"",103,3.94626111506378,combined_2022
+block_area,"",114,0.0168632363988762,combined_2022
+block_area,"",111,0.0446935659984225,combined_2022
+block_area,"",110,2.82022263470107,combined_2022
+block_area,"",118,0.0507821701729854,combined_2022
+block_area,"",116,0.0959176068229861,combined_2022
+block_area,"",121,0.00334898505782141,combined_2022
+block_area,"",120,0.0151230268360204,combined_2022
+bg_area,"",46,63532.6396039749,combined_2022
+bg_area,"",47,55968.816628276,combined_2022
+bg_area,"",48,46931.3221916785,combined_2022
+bg_area,"",49,39524.8096396592,combined_2022
+bg_area,"",50,33086.9377745255,combined_2022
+bg_area,"",51,28967.7744480779,combined_2022
+bg_area,"",52,24589.1290359462,combined_2022
+bg_area,"",53,20578.9329719235,combined_2022
+bg_area,"",54,18273.2748218413,combined_2022
+bg_area,"",56,14402.5776524211,combined_2022
+bg_area,"",57,12257.3648771727,combined_2022
+bg_area,"",59,9014.54044599378,combined_2022
+bg_area,"",60,7730.57070223387,combined_2022
+bg_area,"",61,6331.12480036366,combined_2022
+bg_area,"",63,4565.068974439,combined_2022
+bg_area,"",66,2795.52290164519,combined_2022
+bg_area,"",67,2271.63283030242,combined_2022
+bg_area,"",45,74193.9613192428,combined_2022
+bg_area,"",55,16073.9809211349,combined_2022
+bg_area,"",58,10597.6583744004,combined_2022
+bg_area,"",62,5295.74670839638,combined_2022
+bg_area,"",69,1625.40201817845,combined_2022
+bg_area,"",-1,2444434.47996102,combined_2022
+bg_area,"",65,3079.28740590002,combined_2022
+bg_area,"",71,1228.72911344449,combined_2022
+bg_area,"",94,5.36586415579154,combined_2022
+bg_area,"",73,686.934015807849,combined_2022
+bg_area,"",75,738.731419646205,combined_2022
+bg_area,"",76,729.836266525046,combined_2022
+bg_area,"",68,2154.26527583589,combined_2022
+bg_area,"",86,22.4642375169563,combined_2022
+bg_area,"",93,20.2337989149771,combined_2022
+bg_area,"",64,3475.00525075986,combined_2022
+bg_area,"",70,1336.8174639809,combined_2022
+bg_area,"",79,475.646708237868,combined_2022
+bg_area,"",82,89.2764223891824,combined_2022
+bg_area,"",72,958.373510400687,combined_2022
+bg_area,"",78,785.449508022419,combined_2022
+bg_area,"",81,92.692375732896,combined_2022
+bg_area,"",77,1021.45868921278,combined_2022
+bg_area,"",90,13.9028357009762,combined_2022
+bg_area,"",98,2.7632528705067,combined_2022
+bg_area,"",80,305.644169281478,combined_2022
+bg_area,"",74,705.593113234979,combined_2022
+bg_area,"",84,39.6190283525189,combined_2022
+bg_area,"",83,66.0457926024598,combined_2022
+bg_area,"",85,56.7136252365865,combined_2022
+bg_area,"",87,23.5801170618101,combined_2022
+bg_area,"",89,14.6037411096549,combined_2022
+bg_area,"",99,4.60695684935162,combined_2022
+bg_area,"",91,8.43210508617956,combined_2022
+bg_area,"",88,21.6006462011725,combined_2022
+bg_area,"",95,9.40635330505424,combined_2022
+bg_area,"",104,1.5885709809244,combined_2022
+bg_area,"",92,15.5451332345252,combined_2022
+bg_area,"",96,17.1795111727779,combined_2022
+bg_area,"",108,0.113000429354573,combined_2022
+bg_area,"",107,2.04445199173235,combined_2022
+bg_area,"",102,0.620578104793535,combined_2022
+bg_area,"",101,1.55274309083905,combined_2022
+bg_area,"",100,7.26772601993994,combined_2022
+bg_area,"",119,0.097904074118021,combined_2022
+bg_area,"",124,0.0122380092903971,combined_2022
+bg_area,"",122,0.130941879732656,combined_2022
+bg_area,"",115,0.0862024646389783,combined_2022
+bg_area,"",97,1.74092080456607,combined_2022
+bg_area,"",109,0.363871202250677,combined_2022
+bg_area,"",117,0.0499994583114708,combined_2022
+bg_area,"",106,0.986756032454128,combined_2022
+bg_area,"",112,0.146896124332755,combined_2022
+bg_area,"",105,1.00919321527608,combined_2022
+bg_area,"",103,7.96862694657936,combined_2022
+bg_area,"",114,0.0242948927137084,combined_2022
+bg_area,"",111,0.174900679701004,combined_2022
+bg_area,"",110,3.68458467612932,combined_2022
+bg_area,"",118,0.216232251885478,combined_2022
+bg_area,"",116,0.0319580930931349,combined_2022
+bg_area,"",121,0.00199407925828673,combined_2022
+bg_area,"",120,0.0121038582058367,combined_2022
+bsa,point dx+00.0_dy+00.0,-1,2476486.58290712,combined_2022
+bsa,point dx+00.0_dy+00.0,48,53773.7854577888,combined_2022
+bsa,point dx+00.0_dy+00.0,47,64583.546640397,combined_2022
+bsa,point dx+00.0_dy+00.0,63,1332.21685579606,combined_2022
+bsa,point dx+00.0_dy+00.0,46,75070.8474301237,combined_2022
+bsa,point dx+00.0_dy+00.0,49,41399.9912147266,combined_2022
+bsa,point dx+00.0_dy+00.0,50,31645.5152887792,combined_2022
+bsa,point dx+00.0_dy+00.0,51,27520.6991011838,combined_2022
+bsa,point dx+00.0_dy+00.0,53,16211.0779706508,combined_2022
+bsa,point dx+00.0_dy+00.0,45,91040.7391885283,combined_2022
+bsa,point dx+00.0_dy+00.0,58,6076.04845381667,combined_2022
+bsa,point dx+00.0_dy+00.0,55,11323.8975359377,combined_2022
+bsa,point dx+00.0_dy+00.0,54,13456.2360205646,combined_2022
+bsa,point dx+00.0_dy+00.0,52,20384.788705719,combined_2022
+bsa,point dx+00.0_dy+00.0,56,8831.24975418295,combined_2022
+bsa,point dx+00.0_dy+00.0,64,901.874546801595,combined_2022
+bsa,point dx+00.0_dy+00.0,57,6684.04556749807,combined_2022
+bsa,point dx+00.0_dy+00.0,62,1681.19158496702,combined_2022
+bsa,point dx+00.0_dy+00.0,60,2885.17823112199,combined_2022
+bsa,point dx+00.0_dy+00.0,59,3653.79065654543,combined_2022
+bsa,point dx+00.0_dy+00.0,66,542.140201173903,combined_2022
+bsa,point dx+00.0_dy+00.0,65,546.727065861512,combined_2022
+bsa,point dx+00.0_dy+00.0,67,413.681768307728,combined_2022
+bsa,point dx+00.0_dy+00.0,61,2153.85675439481,combined_2022
+bsa,point dx+00.0_dy+00.0,87,14.6108032740818,combined_2022
+bsa,point dx+00.0_dy+00.0,69,594.902219005955,combined_2022
+bsa,point dx+00.0_dy+00.0,76,168.331566939048,combined_2022
+bsa,point dx+00.0_dy+00.0,68,463.327471789567,combined_2022
+bsa,point dx+00.0_dy+00.0,85,26.1414404342164,combined_2022
+bsa,point dx+00.0_dy+00.0,75,59.8953217706568,combined_2022
+bsa,point dx+00.0_dy+00.0,72,165.446667912356,combined_2022
+bsa,point dx+00.0_dy+00.0,74,117.021987526765,combined_2022
+bsa,point dx+00.0_dy+00.0,71,171.883241600662,combined_2022
+bsa,point dx+00.0_dy+00.0,77,83.0300006843641,combined_2022
+bsa,point dx+00.0_dy+00.0,84,7.87229894307127,combined_2022
+bsa,point dx+00.0_dy+00.0,70,314.879483304686,combined_2022
+bsa,point dx+00.0_dy+00.0,73,141.723697820877,combined_2022
+bsa,point dx+00.0_dy+00.0,89,3.02017315820411,combined_2022
+bsa,point dx+00.0_dy+00.0,78,95.7688827404366,combined_2022
+bsa,point dx+00.0_dy+00.0,83,65.3892617943941,combined_2022
+bsa,point dx+00.0_dy+00.0,90,5.36824116077575,combined_2022
+bsa,point dx+00.0_dy+00.0,82,7.87165936833319,combined_2022
+bsa,point dx+00.0_dy+00.0,79,62.4668060849595,combined_2022
+bsa,point dx+00.0_dy+00.0,81,33.9992726039282,combined_2022
+bsa,point dx+00.0_dy+00.0,80,30.0417475327148,combined_2022
+bsa,point dx+00.0_dy+00.0,91,1.98793891435115,combined_2022
+bsa,point dx+00.0_dy+00.0,98,0.577603273641112,combined_2022
+bsa,point dx+00.0_dy+00.0,99,3.4673907632045,combined_2022
+bsa,point dx+00.0_dy+00.0,95,3.8909529955492,combined_2022
+bsa,point dx+00.0_dy+00.0,103,0.880106079571109,combined_2022
+bsa,point dx+00.0_dy+00.0,88,11.1941616261299,combined_2022
+bsa,point dx+00.0_dy+00.0,92,1.08657233273951,combined_2022
+bsa,point dx+00.0_dy+00.0,96,4.61256719407575,combined_2022
+bsa,point dx+00.0_dy+00.0,86,1.37826648186947,combined_2022
+bsa,point dx+00.0_dy+00.0,100,14.2270948600034,combined_2022
+bsa,point dx+00.0_dy+00.0,93,2.66651058291535,combined_2022
+bsa,point dx+00.0_dy+00.0,94,0.0275491753566783,combined_2022
+bsa,point dx+00.0_dy+00.0,104,0,combined_2022
+bsa,point dx+00.0_dy+00.0,107,0.000373905655058469,combined_2022
+bsa,point dx+00.0_dy+00.0,102,0.0698534854453567,combined_2022
+bsa,point dx+00.0_dy+00.0,119,0,combined_2022
+bsa,point dx+00.0_dy+00.0,124,0,combined_2022
+bsa,point dx+00.0_dy+00.0,101,0,combined_2022
+bsa,point dx+00.0_dy+00.0,97,0.000329315535624111,combined_2022
+bsa,point dx+00.0_dy+00.0,109,0,combined_2022
+bsa,point dx+00.0_dy+00.0,112,0.00801459939587777,combined_2022
+bsa,point dx+00.0_dy+00.0,105,0.164652224173152,combined_2022
+bsa,point dx+00.0_dy+00.0,114,0.0126886703886068,combined_2022
+bsa,point dx+00.0_dy+00.0,111,0.0446935659984225,combined_2022
+bsa,point dx+00.0_dy+00.0,108,0,combined_2022
+bsa,point dx+00.0_dy+00.0,106,0.00153251351982385,combined_2022
+bsa,point dx+00.0_dy+00.0,115,0,combined_2022
+bsa,point dx+00.0_dy+00.0,110,0,combined_2022
+bsa,point dx+00.0_dy+00.0,118,0,combined_2022
+bsa,point dx+00.0_dy+00.0,116,0,combined_2022
+bsa,point dx+00.0_dy+00.0,121,0,combined_2022
+bsa,point dx+10.0_dy+00.0,-1,2475779.61816927,combined_2022
+bsa,point dx+10.0_dy+00.0,48,54488.705625858,combined_2022
+bsa,point dx+10.0_dy+00.0,47,64840.7247592486,combined_2022
+bsa,point dx+10.0_dy+00.0,63,1353.73405771142,combined_2022
+bsa,point dx+10.0_dy+00.0,46,75114.0369953405,combined_2022
+bsa,point dx+10.0_dy+00.0,49,40758.0572578609,combined_2022
+bsa,point dx+10.0_dy+00.0,50,31665.1771288382,combined_2022
+bsa,point dx+10.0_dy+00.0,51,27043.7972035561,combined_2022
+bsa,point dx+10.0_dy+00.0,45,91480.2790024084,combined_2022
+bsa,point dx+10.0_dy+00.0,58,5780.87962813108,combined_2022
+bsa,point dx+10.0_dy+00.0,55,11289.7230798741,combined_2022
+bsa,point dx+10.0_dy+00.0,54,13271.2233778911,combined_2022
+bsa,point dx+10.0_dy+00.0,53,15845.0667298536,combined_2022
+bsa,point dx+10.0_dy+00.0,75,71.3216383004931,combined_2022
+bsa,point dx+10.0_dy+00.0,52,20604.6447656168,combined_2022
+bsa,point dx+10.0_dy+00.0,56,8754.78311860696,combined_2022
+bsa,point dx+10.0_dy+00.0,61,2243.44892628455,combined_2022
+bsa,point dx+10.0_dy+00.0,57,6961.25329572798,combined_2022
+bsa,point dx+10.0_dy+00.0,64,960.142156889398,combined_2022
+bsa,point dx+10.0_dy+00.0,60,2927.44381809568,combined_2022
+bsa,point dx+10.0_dy+00.0,62,1827.28802087733,combined_2022
+bsa,point dx+10.0_dy+00.0,65,687.231867198237,combined_2022
+bsa,point dx+10.0_dy+00.0,59,3770.91681411474,combined_2022
+bsa,point dx+10.0_dy+00.0,87,10.8417647955838,combined_2022
+bsa,point dx+10.0_dy+00.0,76,180.147959212436,combined_2022
+bsa,point dx+10.0_dy+00.0,68,462.775713969552,combined_2022
+bsa,point dx+10.0_dy+00.0,67,496.52011990754,combined_2022
+bsa,point dx+10.0_dy+00.0,69,627.833507332969,combined_2022
+bsa,point dx+10.0_dy+00.0,66,559.571386332694,combined_2022
+bsa,point dx+10.0_dy+00.0,85,32.3425107248608,combined_2022
+bsa,point dx+10.0_dy+00.0,72,176.188610207997,combined_2022
+bsa,point dx+10.0_dy+00.0,74,118.057809608869,combined_2022
+bsa,point dx+10.0_dy+00.0,73,134.650502653557,combined_2022
+bsa,point dx+10.0_dy+00.0,71,183.344135843408,combined_2022
+bsa,point dx+10.0_dy+00.0,70,297.518087556826,combined_2022
+bsa,point dx+10.0_dy+00.0,77,89.5012794349815,combined_2022
+bsa,point dx+10.0_dy+00.0,82,14.7861028859332,combined_2022
+bsa,point dx+10.0_dy+00.0,78,106.173303620503,combined_2022
+bsa,point dx+10.0_dy+00.0,81,27.5324676317775,combined_2022
+bsa,point dx+10.0_dy+00.0,83,56.2833812740123,combined_2022
+bsa,point dx+10.0_dy+00.0,90,5.37722545618535,combined_2022
+bsa,point dx+10.0_dy+00.0,88,13.0450772515893,combined_2022
+bsa,point dx+10.0_dy+00.0,80,36.1807861409305,combined_2022
+bsa,point dx+10.0_dy+00.0,79,60.7663473583895,combined_2022
+bsa,point dx+10.0_dy+00.0,91,8.93699814589238,combined_2022
+bsa,point dx+10.0_dy+00.0,84,16.6818197471999,combined_2022
+bsa,point dx+10.0_dy+00.0,98,0.533613076795495,combined_2022
+bsa,point dx+10.0_dy+00.0,99,1.4371902457341,combined_2022
+bsa,point dx+10.0_dy+00.0,95,2.85615771205302,combined_2022
+bsa,point dx+10.0_dy+00.0,103,9.88010607957111,combined_2022
+bsa,point dx+10.0_dy+00.0,86,4.08564213189957,combined_2022
+bsa,point dx+10.0_dy+00.0,92,1.14748553501034,combined_2022
+bsa,point dx+10.0_dy+00.0,96,4.64610193332293,combined_2022
+bsa,point dx+10.0_dy+00.0,100,14.2271279502213,combined_2022
+bsa,point dx+10.0_dy+00.0,89,2.7119781073834,combined_2022
+bsa,point dx+10.0_dy+00.0,93,2.63799977406882,combined_2022
+bsa,point dx+10.0_dy+00.0,94,0.0217604795921866,combined_2022
+bsa,point dx+10.0_dy+00.0,104,0,combined_2022
+bsa,point dx+10.0_dy+00.0,107,0,combined_2022
+bsa,point dx+10.0_dy+00.0,119,0,combined_2022
+bsa,point dx+10.0_dy+00.0,124,0,combined_2022
+bsa,point dx+10.0_dy+00.0,102,0.0493811850199095,combined_2022
+bsa,point dx+10.0_dy+00.0,101,0,combined_2022
+bsa,point dx+10.0_dy+00.0,97,0.000262763436903501,combined_2022
+bsa,point dx+10.0_dy+00.0,109,0,combined_2022
+bsa,point dx+10.0_dy+00.0,112,0.00684552548042703,combined_2022
+bsa,point dx+10.0_dy+00.0,105,0.151657519999237,combined_2022
+bsa,point dx+10.0_dy+00.0,114,0.00619169344004282,combined_2022
+bsa,point dx+10.0_dy+00.0,111,0.0446015544939787,combined_2022
+bsa,point dx+10.0_dy+00.0,108,0,combined_2022
+bsa,point dx+10.0_dy+00.0,106,0.00156208958334966,combined_2022
+bsa,point dx+10.0_dy+00.0,115,0,combined_2022
+bsa,point dx+10.0_dy+00.0,110,0,combined_2022
+bsa,point dx+10.0_dy+00.0,118,0,combined_2022
+bsa,point dx+10.0_dy+00.0,116,0,combined_2022
+bsa,point dx+12.5_dy-07.5,-1,2466509.41231043,combined_2022
+bsa,point dx+12.5_dy-07.5,48,54996.1697604891,combined_2022
+bsa,point dx+12.5_dy-07.5,47,64711.7580695087,combined_2022
+bsa,point dx+12.5_dy-07.5,63,1457.6131516436,combined_2022
+bsa,point dx+12.5_dy-07.5,46,74303.4527855585,combined_2022
+bsa,point dx+12.5_dy-07.5,49,41348.9976478969,combined_2022
+bsa,point dx+12.5_dy-07.5,55,12092.9965717161,combined_2022
+bsa,point dx+12.5_dy-07.5,50,32924.6163648872,combined_2022
+bsa,point dx+12.5_dy-07.5,51,28403.3925112747,combined_2022
+bsa,point dx+12.5_dy-07.5,54,14242.1968713072,combined_2022
+bsa,point dx+12.5_dy-07.5,58,6136.86240933225,combined_2022
+bsa,point dx+12.5_dy-07.5,45,90763.1636753147,combined_2022
+bsa,point dx+12.5_dy-07.5,56,9336.89574405488,combined_2022
+bsa,point dx+12.5_dy-07.5,53,16795.6037908859,combined_2022
+bsa,point dx+12.5_dy-07.5,75,82.7753605737671,combined_2022
+bsa,point dx+12.5_dy-07.5,78,109.130219975887,combined_2022
+bsa,point dx+12.5_dy-07.5,52,22141.0545620312,combined_2022
+bsa,point dx+12.5_dy-07.5,60,3260.90932809414,combined_2022
+bsa,point dx+12.5_dy-07.5,61,2362.66989594067,combined_2022
+bsa,point dx+12.5_dy-07.5,64,963.466534863023,combined_2022
+bsa,point dx+12.5_dy-07.5,57,7533.8922137782,combined_2022
+bsa,point dx+12.5_dy-07.5,59,4168.60253618318,combined_2022
+bsa,point dx+12.5_dy-07.5,62,2481.1222090175,combined_2022
+bsa,point dx+12.5_dy-07.5,65,730.752677507249,combined_2022
+bsa,point dx+12.5_dy-07.5,68,478.047665889713,combined_2022
+bsa,point dx+12.5_dy-07.5,76,166.895724290261,combined_2022
+bsa,point dx+12.5_dy-07.5,87,9.26364058096945,combined_2022
+bsa,point dx+12.5_dy-07.5,67,504.676569289384,combined_2022
+bsa,point dx+12.5_dy-07.5,66,566.514472634387,combined_2022
+bsa,point dx+12.5_dy-07.5,72,191.848655322137,combined_2022
+bsa,point dx+12.5_dy-07.5,74,115.187030369052,combined_2022
+bsa,point dx+12.5_dy-07.5,73,128.557534159004,combined_2022
+bsa,point dx+12.5_dy-07.5,71,169.827913659909,combined_2022
+bsa,point dx+12.5_dy-07.5,107,2.68292030858866,combined_2022
+bsa,point dx+12.5_dy-07.5,70,256.575598196124,combined_2022
+bsa,point dx+12.5_dy-07.5,77,100.858583603455,combined_2022
+bsa,point dx+12.5_dy-07.5,69,437.163609448642,combined_2022
+bsa,point dx+12.5_dy-07.5,82,21.536499630522,combined_2022
+bsa,point dx+12.5_dy-07.5,119,1.10709569062042,combined_2022
+bsa,point dx+12.5_dy-07.5,79,52.4809904249524,combined_2022
+bsa,point dx+12.5_dy-07.5,81,26.9832269853662,combined_2022
+bsa,point dx+12.5_dy-07.5,83,52.8058633217982,combined_2022
+bsa,point dx+12.5_dy-07.5,88,14.0700523762826,combined_2022
+bsa,point dx+12.5_dy-07.5,80,30.0003171738183,combined_2022
+bsa,point dx+12.5_dy-07.5,91,2.05822107715613,combined_2022
+bsa,point dx+12.5_dy-07.5,98,0.541734506352898,combined_2022
+bsa,point dx+12.5_dy-07.5,99,1.44903799776504,combined_2022
+bsa,point dx+12.5_dy-07.5,84,20.4145947904963,combined_2022
+bsa,point dx+12.5_dy-07.5,95,2.7991086484966,combined_2022
+bsa,point dx+12.5_dy-07.5,103,9.88010607957111,combined_2022
+bsa,point dx+12.5_dy-07.5,90,2.8037616784675,combined_2022
+bsa,point dx+12.5_dy-07.5,86,4.9747790485844,combined_2022
+bsa,point dx+12.5_dy-07.5,92,3.04597416344206,combined_2022
+bsa,point dx+12.5_dy-07.5,96,4.6607248786016,combined_2022
+bsa,point dx+12.5_dy-07.5,85,23.0900301011941,combined_2022
+bsa,point dx+12.5_dy-07.5,100,14.2271279502214,combined_2022
+bsa,point dx+12.5_dy-07.5,89,1.52833051728981,combined_2022
+bsa,point dx+12.5_dy-07.5,93,2.62692538034116,combined_2022
+bsa,point dx+12.5_dy-07.5,94,0.0349623483689941,combined_2022
+bsa,point dx+12.5_dy-07.5,104,0,combined_2022
+bsa,point dx+12.5_dy-07.5,102,0.0725511308893709,combined_2022
+bsa,point dx+12.5_dy-07.5,124,0,combined_2022
+bsa,point dx+12.5_dy-07.5,101,0,combined_2022
+bsa,point dx+12.5_dy-07.5,97,0.000565628580641897,combined_2022
+bsa,point dx+12.5_dy-07.5,109,0,combined_2022
+bsa,point dx+12.5_dy-07.5,112,0.00988355044133985,combined_2022
+bsa,point dx+12.5_dy-07.5,105,0.141761761494548,combined_2022
+bsa,point dx+12.5_dy-07.5,114,0.00276731660863955,combined_2022
+bsa,point dx+12.5_dy-07.5,111,0.0443370209620285,combined_2022
+bsa,point dx+12.5_dy-07.5,108,0,combined_2022
+bsa,point dx+12.5_dy-07.5,106,0.00154879853775082,combined_2022
+bsa,point dx+12.5_dy-07.5,115,0,combined_2022
+bsa,point dx+12.5_dy-07.5,110,0,combined_2022
+bsa,point dx+12.5_dy-07.5,118,0,combined_2022
+bsa,point dx+12.5_dy-07.5,116,0,combined_2022
+bsa,point dx+25.0_dy+00.0,-1,2456767.92531305,combined_2022
+bsa,point dx+25.0_dy+00.0,48,54526.0577430692,combined_2022
+bsa,point dx+25.0_dy+00.0,52,23309.3942450437,combined_2022
+bsa,point dx+25.0_dy+00.0,63,1576.64270203903,combined_2022
+bsa,point dx+25.0_dy+00.0,46,74329.2914062744,combined_2022
+bsa,point dx+25.0_dy+00.0,55,12794.7299599401,combined_2022
+bsa,point dx+25.0_dy+00.0,45,90436.3514893713,combined_2022
+bsa,point dx+25.0_dy+00.0,50,33909.157254656,combined_2022
+bsa,point dx+25.0_dy+00.0,47,63872.9982034751,combined_2022
+bsa,point dx+25.0_dy+00.0,49,42063.9766955067,combined_2022
+bsa,point dx+25.0_dy+00.0,58,6894.29650140408,combined_2022
+bsa,point dx+25.0_dy+00.0,51,29113.2043862684,combined_2022
+bsa,point dx+25.0_dy+00.0,56,10204.4466164932,combined_2022
+bsa,point dx+25.0_dy+00.0,53,17426.7570889796,combined_2022
+bsa,point dx+25.0_dy+00.0,75,106.054517708851,combined_2022
+bsa,point dx+25.0_dy+00.0,54,16033.1587923331,combined_2022
+bsa,point dx+25.0_dy+00.0,57,7992.1087957816,combined_2022
+bsa,point dx+25.0_dy+00.0,61,2732.96407655852,combined_2022
+bsa,point dx+25.0_dy+00.0,64,1124.37079211887,combined_2022
+bsa,point dx+25.0_dy+00.0,60,3537.35156321094,combined_2022
+bsa,point dx+25.0_dy+00.0,59,4729.81560259394,combined_2022
+bsa,point dx+25.0_dy+00.0,65,1034.6982805325,combined_2022
+bsa,point dx+25.0_dy+00.0,62,2649.63261091021,combined_2022
+bsa,point dx+25.0_dy+00.0,87,15.7496705173362,combined_2022
+bsa,point dx+25.0_dy+00.0,76,190.016690859675,combined_2022
+bsa,point dx+25.0_dy+00.0,68,544.401765086699,combined_2022
+bsa,point dx+25.0_dy+00.0,67,545.523552103786,combined_2022
+bsa,point dx+25.0_dy+00.0,72,191.925238372153,combined_2022
+bsa,point dx+25.0_dy+00.0,66,685.619644181198,combined_2022
+bsa,point dx+25.0_dy+00.0,70,311.708013035524,combined_2022
+bsa,point dx+25.0_dy+00.0,74,160.682778790916,combined_2022
+bsa,point dx+25.0_dy+00.0,73,165.633958509434,combined_2022
+bsa,point dx+25.0_dy+00.0,71,194.450295695651,combined_2022
+bsa,point dx+25.0_dy+00.0,69,481.371739563791,combined_2022
+bsa,point dx+25.0_dy+00.0,81,38.5080095466812,combined_2022
+bsa,point dx+25.0_dy+00.0,77,120.663837961792,combined_2022
+bsa,point dx+25.0_dy+00.0,82,20.1573421638098,combined_2022
+bsa,point dx+25.0_dy+00.0,119,1.56837300106227,combined_2022
+bsa,point dx+25.0_dy+00.0,79,75.3810792492553,combined_2022
+bsa,point dx+25.0_dy+00.0,78,110.692966290958,combined_2022
+bsa,point dx+25.0_dy+00.0,83,57.6295424690563,combined_2022
+bsa,point dx+25.0_dy+00.0,88,43.7873530671115,combined_2022
+bsa,point dx+25.0_dy+00.0,85,35.6918128403468,combined_2022
+bsa,point dx+25.0_dy+00.0,80,40.8511799881919,combined_2022
+bsa,point dx+25.0_dy+00.0,84,26.9976287060279,combined_2022
+bsa,point dx+25.0_dy+00.0,96,8.10363815549349,combined_2022
+bsa,point dx+25.0_dy+00.0,95,3.56173422757504,combined_2022
+bsa,point dx+25.0_dy+00.0,98,0.533613076795495,combined_2022
+bsa,point dx+25.0_dy+00.0,99,1.4371902457341,combined_2022
+bsa,point dx+25.0_dy+00.0,103,9.88010607957111,combined_2022
+bsa,point dx+25.0_dy+00.0,92,8.55424011191466,combined_2022
+bsa,point dx+25.0_dy+00.0,94,2.40197627329789,combined_2022
+bsa,point dx+25.0_dy+00.0,86,3.18187180517566,combined_2022
+bsa,point dx+25.0_dy+00.0,91,9.37204088385462,combined_2022
+bsa,point dx+25.0_dy+00.0,90,1.19983338226457,combined_2022
+bsa,point dx+25.0_dy+00.0,89,2.7119781073834,combined_2022
+bsa,point dx+25.0_dy+00.0,93,3.39320001007847,combined_2022
+bsa,point dx+25.0_dy+00.0,104,0,combined_2022
+bsa,point dx+25.0_dy+00.0,107,0,combined_2022
+bsa,point dx+25.0_dy+00.0,124,0,combined_2022
+bsa,point dx+25.0_dy+00.0,102,0.0493811850199095,combined_2022
+bsa,point dx+25.0_dy+00.0,101,0,combined_2022
+bsa,point dx+25.0_dy+00.0,97,0.000262763436903501,combined_2022
+bsa,point dx+25.0_dy+00.0,109,0,combined_2022
+bsa,point dx+25.0_dy+00.0,112,0.00684552548042703,combined_2022
+bsa,point dx+25.0_dy+00.0,100,0.0109659997552127,combined_2022
+bsa,point dx+25.0_dy+00.0,105,0.151657519999237,combined_2022
+bsa,point dx+25.0_dy+00.0,114,0.00619169344004282,combined_2022
+bsa,point dx+25.0_dy+00.0,111,0.0446015544939787,combined_2022
+bsa,point dx+25.0_dy+00.0,108,0,combined_2022
+bsa,point dx+25.0_dy+00.0,106,0.00156208958334966,combined_2022
+bsa,point dx+25.0_dy+00.0,115,0,combined_2022
+bsa,point dx+25.0_dy+00.0,110,0,combined_2022
+bsa,point dx+25.0_dy+00.0,118,0,combined_2022
+bsa,point dx+25.0_dy+00.0,116,0,combined_2022
+bsa,point dx-05.0_dy+00.0,-1,2473494.24379742,combined_2022
+bsa,point dx-05.0_dy+00.0,47,64454.1795519698,combined_2022
+bsa,point dx-05.0_dy+00.0,63,1434.74289056813,combined_2022
+bsa,point dx-05.0_dy+00.0,46,74521.8538123016,combined_2022
+bsa,point dx-05.0_dy+00.0,49,41477.0042072906,combined_2022
+bsa,point dx-05.0_dy+00.0,48,53564.9566932161,combined_2022
+bsa,point dx-05.0_dy+00.0,50,32226.6510463035,combined_2022
+bsa,point dx-05.0_dy+00.0,51,28189.4091317382,combined_2022
+bsa,point dx-05.0_dy+00.0,53,16440.2184437983,combined_2022
+bsa,point dx-05.0_dy+00.0,45,90580.1182115396,combined_2022
+bsa,point dx-05.0_dy+00.0,55,11820.2255743247,combined_2022
+bsa,point dx-05.0_dy+00.0,58,6218.56412084907,combined_2022
+bsa,point dx-05.0_dy+00.0,54,14040.7461730307,combined_2022
+bsa,point dx-05.0_dy+00.0,52,20579.2933598,combined_2022
+bsa,point dx-05.0_dy+00.0,56,9313.74045130154,combined_2022
+bsa,point dx-05.0_dy+00.0,57,6896.87012509646,combined_2022
+bsa,point dx-05.0_dy+00.0,62,1725.45889210871,combined_2022
+bsa,point dx-05.0_dy+00.0,60,3170.82665722362,combined_2022
+bsa,point dx-05.0_dy+00.0,59,3889.39421598417,combined_2022
+bsa,point dx-05.0_dy+00.0,66,555.480467533699,combined_2022
+bsa,point dx-05.0_dy+00.0,65,594.201823414183,combined_2022
+bsa,point dx-05.0_dy+00.0,67,419.53752515973,combined_2022
+bsa,point dx-05.0_dy+00.0,61,2124.79495256811,combined_2022
+bsa,point dx-05.0_dy+00.0,87,13.0189065395108,combined_2022
+bsa,point dx-05.0_dy+00.0,64,900.618749891884,combined_2022
+bsa,point dx-05.0_dy+00.0,69,587.248606032036,combined_2022
+bsa,point dx-05.0_dy+00.0,72,145.317468774099,combined_2022
+bsa,point dx-05.0_dy+00.0,76,140.244137233096,combined_2022
+bsa,point dx-05.0_dy+00.0,68,458.631371093653,combined_2022
+bsa,point dx-05.0_dy+00.0,85,26.2596579685673,combined_2022
+bsa,point dx-05.0_dy+00.0,75,64.1499898913404,combined_2022
+bsa,point dx-05.0_dy+00.0,74,108.095745178235,combined_2022
+bsa,point dx-05.0_dy+00.0,71,181.305106107698,combined_2022
+bsa,point dx-05.0_dy+00.0,77,86.6155205631989,combined_2022
+bsa,point dx-05.0_dy+00.0,84,6.53897980476367,combined_2022
+bsa,point dx-05.0_dy+00.0,70,335.277307733799,combined_2022
+bsa,point dx-05.0_dy+00.0,73,131.123008774876,combined_2022
+bsa,point dx-05.0_dy+00.0,89,3.08964708677326,combined_2022
+bsa,point dx-05.0_dy+00.0,78,99.1708922366661,combined_2022
+bsa,point dx-05.0_dy+00.0,83,69.361421917778,combined_2022
+bsa,point dx-05.0_dy+00.0,90,5.37722545618535,combined_2022
+bsa,point dx-05.0_dy+00.0,82,8.35058637104141,combined_2022
+bsa,point dx-05.0_dy+00.0,80,31.0601649110754,combined_2022
+bsa,point dx-05.0_dy+00.0,79,63.0172502089393,combined_2022
+bsa,point dx-05.0_dy+00.0,81,37.6833925617722,combined_2022
+bsa,point dx-05.0_dy+00.0,91,1.88183781347767,combined_2022
+bsa,point dx-05.0_dy+00.0,99,3.41965179775455,combined_2022
+bsa,point dx-05.0_dy+00.0,95,4.89635225192962,combined_2022
+bsa,point dx-05.0_dy+00.0,88,10.1845558000835,combined_2022
+bsa,point dx-05.0_dy+00.0,92,1.14748553501034,combined_2022
+bsa,point dx-05.0_dy+00.0,96,4.64610193332293,combined_2022
+bsa,point dx-05.0_dy+00.0,86,1.51186920337332,combined_2022
+bsa,point dx-05.0_dy+00.0,100,14.2271279502213,combined_2022
+bsa,point dx-05.0_dy+00.0,93,2.63799977406882,combined_2022
+bsa,point dx-05.0_dy+00.0,94,0.0217604795921866,combined_2022
+bsa,point dx-05.0_dy+00.0,104,0,combined_2022
+bsa,point dx-05.0_dy+00.0,107,0,combined_2022
+bsa,point dx-05.0_dy+00.0,98,0.0974942525813354,combined_2022
+bsa,point dx-05.0_dy+00.0,119,0,combined_2022
+bsa,point dx-05.0_dy+00.0,124,0,combined_2022
+bsa,point dx-05.0_dy+00.0,102,0.0493811850199095,combined_2022
+bsa,point dx-05.0_dy+00.0,101,0,combined_2022
+bsa,point dx-05.0_dy+00.0,97,0.000262763436903501,combined_2022
+bsa,point dx-05.0_dy+00.0,109,0,combined_2022
+bsa,point dx-05.0_dy+00.0,112,0.00684552548042703,combined_2022
+bsa,point dx-05.0_dy+00.0,105,0.151657519999237,combined_2022
+bsa,point dx-05.0_dy+00.0,114,0.00619169344004282,combined_2022
+bsa,point dx-05.0_dy+00.0,111,0.0446015544939787,combined_2022
+bsa,point dx-05.0_dy+00.0,108,0,combined_2022
+bsa,point dx-05.0_dy+00.0,106,0.00156208958334966,combined_2022
+bsa,point dx-05.0_dy+00.0,115,0,combined_2022
+bsa,point dx-05.0_dy+00.0,103,0,combined_2022
+bsa,point dx-05.0_dy+00.0,110,0,combined_2022
+bsa,point dx-05.0_dy+00.0,118,0,combined_2022
+bsa,point dx-05.0_dy+00.0,116,0,combined_2022
+bsa,point dx+10.0_dy+15.0,-1,2474025.47357478,combined_2022
+bsa,point dx+10.0_dy+15.0,46,75090.9477489886,combined_2022
+bsa,point dx+10.0_dy+15.0,45,91052.9581046795,combined_2022
+bsa,point dx+10.0_dy+15.0,49,40865.5698587266,combined_2022
+bsa,point dx+10.0_dy+15.0,48,55157.4173641456,combined_2022
+bsa,point dx+10.0_dy+15.0,63,1427.05246027548,combined_2022
+bsa,point dx+10.0_dy+15.0,58,5985.9243026081,combined_2022
+bsa,point dx+10.0_dy+15.0,51,27402.341992475,combined_2022
+bsa,point dx+10.0_dy+15.0,50,31321.5263630848,combined_2022
+bsa,point dx+10.0_dy+15.0,55,11658.6261221563,combined_2022
+bsa,point dx+10.0_dy+15.0,53,16099.6187901416,combined_2022
+bsa,point dx+10.0_dy+15.0,52,20838.7605825558,combined_2022
+bsa,point dx+10.0_dy+15.0,47,63367.9424242328,combined_2022
+bsa,point dx+10.0_dy+15.0,54,13407.1350631502,combined_2022
+bsa,point dx+10.0_dy+15.0,59,3728.90602515732,combined_2022
+bsa,point dx+10.0_dy+15.0,75,82.4623230595205,combined_2022
+bsa,point dx+10.0_dy+15.0,62,2112.69481734307,combined_2022
+bsa,point dx+10.0_dy+15.0,66,666.005446478473,combined_2022
+bsa,point dx+10.0_dy+15.0,67,509.321025260869,combined_2022
+bsa,point dx+10.0_dy+15.0,57,7322.53005378811,combined_2022
+bsa,point dx+10.0_dy+15.0,60,2929.65144894377,combined_2022
+bsa,point dx+10.0_dy+15.0,64,1176.41823627409,combined_2022
+bsa,point dx+10.0_dy+15.0,56,8800.15713019492,combined_2022
+bsa,point dx+10.0_dy+15.0,87,16.6997953908459,combined_2022
+bsa,point dx+10.0_dy+15.0,65,815.968211814476,combined_2022
+bsa,point dx+10.0_dy+15.0,61,2449.2712344718,combined_2022
+bsa,point dx+10.0_dy+15.0,70,353.642039648098,combined_2022
+bsa,point dx+10.0_dy+15.0,68,499.165079026391,combined_2022
+bsa,point dx+10.0_dy+15.0,72,176.576910777271,combined_2022
+bsa,point dx+10.0_dy+15.0,76,178.521645489808,combined_2022
+bsa,point dx+10.0_dy+15.0,88,18.6692347456844,combined_2022
+bsa,point dx+10.0_dy+15.0,69,668.948369430335,combined_2022
+bsa,point dx+10.0_dy+15.0,85,46.1122912342526,combined_2022
+bsa,point dx+10.0_dy+15.0,73,176.008135970397,combined_2022
+bsa,point dx+10.0_dy+15.0,78,111.828319599028,combined_2022
+bsa,point dx+10.0_dy+15.0,90,8.01137959980819,combined_2022
+bsa,point dx+10.0_dy+15.0,74,159.929237432083,combined_2022
+bsa,point dx+10.0_dy+15.0,71,174.898558275886,combined_2022
+bsa,point dx+10.0_dy+15.0,77,97.3742547008266,combined_2022
+bsa,point dx+10.0_dy+15.0,89,10.3892820572303,combined_2022
+bsa,point dx+10.0_dy+15.0,82,15.7840212183114,combined_2022
+bsa,point dx+10.0_dy+15.0,79,85.4347678659047,combined_2022
+bsa,point dx+10.0_dy+15.0,94,1.98068085517662,combined_2022
+bsa,point dx+10.0_dy+15.0,83,64.8437686262932,combined_2022
+bsa,point dx+10.0_dy+15.0,80,35.925501942845,combined_2022
+bsa,point dx+10.0_dy+15.0,86,14.3340494743455,combined_2022
+bsa,point dx+10.0_dy+15.0,81,31.0587586135646,combined_2022
+bsa,point dx+10.0_dy+15.0,91,8.23142163037036,combined_2022
+bsa,point dx+10.0_dy+15.0,84,11.9811930363622,combined_2022
+bsa,point dx+10.0_dy+15.0,98,0.533613076795495,combined_2022
+bsa,point dx+10.0_dy+15.0,99,1.4371902457341,combined_2022
+bsa,point dx+10.0_dy+15.0,95,3.73626379162413,combined_2022
+bsa,point dx+10.0_dy+15.0,92,1.14748553501034,combined_2022
+bsa,point dx+10.0_dy+15.0,96,1.79625090282258,combined_2022
+bsa,point dx+10.0_dy+15.0,105,6.56198444012801,combined_2022
+bsa,point dx+10.0_dy+15.0,93,2.63799977406882,combined_2022
+bsa,point dx+10.0_dy+15.0,104,0,combined_2022
+bsa,point dx+10.0_dy+15.0,107,0,combined_2022
+bsa,point dx+10.0_dy+15.0,119,0,combined_2022
+bsa,point dx+10.0_dy+15.0,124,0,combined_2022
+bsa,point dx+10.0_dy+15.0,102,0.0493811850199095,combined_2022
+bsa,point dx+10.0_dy+15.0,101,0,combined_2022
+bsa,point dx+10.0_dy+15.0,97,0.000262763436903501,combined_2022
+bsa,point dx+10.0_dy+15.0,109,0,combined_2022
+bsa,point dx+10.0_dy+15.0,112,0.00684552548042703,combined_2022
+bsa,point dx+10.0_dy+15.0,100,0.0109659997552127,combined_2022
+bsa,point dx+10.0_dy+15.0,114,0.00619169344004282,combined_2022
+bsa,point dx+10.0_dy+15.0,111,0.0446015544939787,combined_2022
+bsa,point dx+10.0_dy+15.0,108,0,combined_2022
+bsa,point dx+10.0_dy+15.0,106,0.00156208958334966,combined_2022
+bsa,point dx+10.0_dy+15.0,115,0,combined_2022
+bsa,point dx+10.0_dy+15.0,103,0,combined_2022
+bsa,point dx+10.0_dy+15.0,110,0,combined_2022
+bsa,point dx+10.0_dy+15.0,118,0,combined_2022
+bsa,point dx+10.0_dy+15.0,116,0,combined_2022
+bsa,point dx+10.0_dy-15.0,-1,2457406.55219769,combined_2022
+bsa,point dx+10.0_dy-15.0,48,54997.4767195,combined_2022
+bsa,point dx+10.0_dy-15.0,47,65461.3557380346,combined_2022
+bsa,point dx+10.0_dy-15.0,63,1689.25411847403,combined_2022
+bsa,point dx+10.0_dy-15.0,46,74501.0913132057,combined_2022
+bsa,point dx+10.0_dy-15.0,49,41838.2690003053,combined_2022
+bsa,point dx+10.0_dy-15.0,55,12626.5246641756,combined_2022
+bsa,point dx+10.0_dy-15.0,50,34031.690668596,combined_2022
+bsa,point dx+10.0_dy-15.0,51,29941.102382698,combined_2022
+bsa,point dx+10.0_dy-15.0,54,15180.5117442404,combined_2022
+bsa,point dx+10.0_dy-15.0,45,89516.8967460936,combined_2022
+bsa,point dx+10.0_dy-15.0,58,6592.85460488373,combined_2022
+bsa,point dx+10.0_dy-15.0,76,167.332664134093,combined_2022
+bsa,point dx+10.0_dy-15.0,59,4450.42940408705,combined_2022
+bsa,point dx+10.0_dy-15.0,57,8193.10278169956,combined_2022
+bsa,point dx+10.0_dy-15.0,52,23131.6000646139,combined_2022
+bsa,point dx+10.0_dy-15.0,56,10148.2422026001,combined_2022
+bsa,point dx+10.0_dy-15.0,53,17675.4050201212,combined_2022
+bsa,point dx+10.0_dy-15.0,64,991.590913772546,combined_2022
+bsa,point dx+10.0_dy-15.0,75,68.4246019457052,combined_2022
+bsa,point dx+10.0_dy-15.0,78,109.266047420029,combined_2022
+bsa,point dx+10.0_dy-15.0,66,591.351027241025,combined_2022
+bsa,point dx+10.0_dy-15.0,60,3487.05898372515,combined_2022
+bsa,point dx+10.0_dy-15.0,67,538.954924045983,combined_2022
+bsa,point dx+10.0_dy-15.0,61,2616.51864382995,combined_2022
+bsa,point dx+10.0_dy-15.0,62,2495.75788765286,combined_2022
+bsa,point dx+10.0_dy-15.0,65,771.265739277882,combined_2022
+bsa,point dx+10.0_dy-15.0,68,429.2823185755,combined_2022
+bsa,point dx+10.0_dy-15.0,87,11.4781927576423,combined_2022
+bsa,point dx+10.0_dy-15.0,72,176.774725334103,combined_2022
+bsa,point dx+10.0_dy-15.0,74,90.6031628040346,combined_2022
+bsa,point dx+10.0_dy-15.0,73,134.033962387033,combined_2022
+bsa,point dx+10.0_dy-15.0,71,184.045972658837,combined_2022
+bsa,point dx+10.0_dy-15.0,107,2.68291977011358,combined_2022
+bsa,point dx+10.0_dy-15.0,69,417.566003073848,combined_2022
+bsa,point dx+10.0_dy-15.0,70,282.430309160891,combined_2022
+bsa,point dx+10.0_dy-15.0,82,22.0208527914796,combined_2022
+bsa,point dx+10.0_dy-15.0,81,21.874544020812,combined_2022
+bsa,point dx+10.0_dy-15.0,83,35.3380543779635,combined_2022
+bsa,point dx+10.0_dy-15.0,77,86.5969859877078,combined_2022
+bsa,point dx+10.0_dy-15.0,88,8.96168191436526,combined_2022
+bsa,point dx+10.0_dy-15.0,86,4.2986935571431,combined_2022
+bsa,point dx+10.0_dy-15.0,79,43.5028778331631,combined_2022
+bsa,point dx+10.0_dy-15.0,80,28.9793136336852,combined_2022
+bsa,point dx+10.0_dy-15.0,91,1.88183781347767,combined_2022
+bsa,point dx+10.0_dy-15.0,99,1.4371902457341,combined_2022
+bsa,point dx+10.0_dy-15.0,84,8.93764667984703,combined_2022
+bsa,point dx+10.0_dy-15.0,95,4.82420238435516,combined_2022
+bsa,point dx+10.0_dy-15.0,103,9.88010607957111,combined_2022
+bsa,point dx+10.0_dy-15.0,90,2.80150551297986,combined_2022
+bsa,point dx+10.0_dy-15.0,92,2.49661153106228,combined_2022
+bsa,point dx+10.0_dy-15.0,85,23.7654687958056,combined_2022
+bsa,point dx+10.0_dy-15.0,96,6.85797072359859,combined_2022
+bsa,point dx+10.0_dy-15.0,100,14.2271279502213,combined_2022
+bsa,point dx+10.0_dy-15.0,89,1.09670644805887,combined_2022
+bsa,point dx+10.0_dy-15.0,94,0.0217604795921866,combined_2022
+bsa,point dx+10.0_dy-15.0,104,0,combined_2022
+bsa,point dx+10.0_dy-15.0,93,0.0624940734435903,combined_2022
+bsa,point dx+10.0_dy-15.0,98,0.0974942525813354,combined_2022
+bsa,point dx+10.0_dy-15.0,119,0,combined_2022
+bsa,point dx+10.0_dy-15.0,124,0,combined_2022
+bsa,point dx+10.0_dy-15.0,102,0.0493811850199095,combined_2022
+bsa,point dx+10.0_dy-15.0,101,0,combined_2022
+bsa,point dx+10.0_dy-15.0,97,0.000262763436903501,combined_2022
+bsa,point dx+10.0_dy-15.0,109,0,combined_2022
+bsa,point dx+10.0_dy-15.0,112,0.00684552548042703,combined_2022
+bsa,point dx+10.0_dy-15.0,105,0.151657519999237,combined_2022
+bsa,point dx+10.0_dy-15.0,114,0.00619169344004282,combined_2022
+bsa,point dx+10.0_dy-15.0,111,0.0446015544939787,combined_2022
+bsa,point dx+10.0_dy-15.0,108,0,combined_2022
+bsa,point dx+10.0_dy-15.0,106,0.00156208958334966,combined_2022
+bsa,point dx+10.0_dy-15.0,115,0,combined_2022
+bsa,point dx+10.0_dy-15.0,110,0,combined_2022
+bsa,point dx+10.0_dy-15.0,118,0,combined_2022
+bsa,point dx+10.0_dy-15.0,116,0,combined_2022
+bsa,point dx+40.0_dy+00.0,-1,2434056.171093,combined_2022
+bsa,point dx+40.0_dy+00.0,48,54661.8951371888,combined_2022
+bsa,point dx+40.0_dy+00.0,52,24770.9908408646,combined_2022
+bsa,point dx+40.0_dy+00.0,63,2334.42036036599,combined_2022
+bsa,point dx+40.0_dy+00.0,46,73894.329474186,combined_2022
+bsa,point dx+40.0_dy+00.0,55,14731.7734408501,combined_2022
+bsa,point dx+40.0_dy+00.0,45,89643.9873345802,combined_2022
+bsa,point dx+40.0_dy+00.0,50,35982.1288831571,combined_2022
+bsa,point dx+40.0_dy+00.0,47,63942.5398862724,combined_2022
+bsa,point dx+40.0_dy+00.0,62,3159.75270141348,combined_2022
+bsa,point dx+40.0_dy+00.0,58,8411.16898495102,combined_2022
+bsa,point dx+40.0_dy+00.0,76,214.265981663883,combined_2022
+bsa,point dx+40.0_dy+00.0,54,17772.5728198095,combined_2022
+bsa,point dx+40.0_dy+00.0,56,12020.4041093237,combined_2022
+bsa,point dx+40.0_dy+00.0,49,43985.906960273,combined_2022
+bsa,point dx+40.0_dy+00.0,53,19504.6724503403,combined_2022
+bsa,point dx+40.0_dy+00.0,51,30844.488749609,combined_2022
+bsa,point dx+40.0_dy+00.0,75,117.229123293104,combined_2022
+bsa,point dx+40.0_dy+00.0,57,9772.03792790034,combined_2022
+bsa,point dx+40.0_dy+00.0,61,3559.04379507555,combined_2022
+bsa,point dx+40.0_dy+00.0,67,652.183244549254,combined_2022
+bsa,point dx+40.0_dy+00.0,64,1434.20173779672,combined_2022
+bsa,point dx+40.0_dy+00.0,60,4653.87027862874,combined_2022
+bsa,point dx+40.0_dy+00.0,59,5689.22161859836,combined_2022
+bsa,point dx+40.0_dy+00.0,65,1275.92673521548,combined_2022
+bsa,point dx+40.0_dy+00.0,68,661.102050609246,combined_2022
+bsa,point dx+40.0_dy+00.0,87,20.0026025387821,combined_2022
+bsa,point dx+40.0_dy+00.0,69,647.780286952851,combined_2022
+bsa,point dx+40.0_dy+00.0,72,207.182051459514,combined_2022
+bsa,point dx+40.0_dy+00.0,71,244.149645506906,combined_2022
+bsa,point dx+40.0_dy+00.0,66,884.589430646612,combined_2022
+bsa,point dx+40.0_dy+00.0,70,413.346319846531,combined_2022
+bsa,point dx+40.0_dy+00.0,73,208.247395663089,combined_2022
+bsa,point dx+40.0_dy+00.0,74,175.702984012389,combined_2022
+bsa,point dx+40.0_dy+00.0,81,45.8278377162194,combined_2022
+bsa,point dx+40.0_dy+00.0,77,162.5758377586,combined_2022
+bsa,point dx+40.0_dy+00.0,82,24.9784853390192,combined_2022
+bsa,point dx+40.0_dy+00.0,119,1.56837300106227,combined_2022
+bsa,point dx+40.0_dy+00.0,79,93.0955566478275,combined_2022
+bsa,point dx+40.0_dy+00.0,88,45.769052962256,combined_2022
+bsa,point dx+40.0_dy+00.0,78,124.265730173295,combined_2022
+bsa,point dx+40.0_dy+00.0,85,39.1292981761561,combined_2022
+bsa,point dx+40.0_dy+00.0,80,44.4414092727693,combined_2022
+bsa,point dx+40.0_dy+00.0,84,21.9344429397438,combined_2022
+bsa,point dx+40.0_dy+00.0,83,66.8097614360117,combined_2022
+bsa,point dx+40.0_dy+00.0,96,11.1036381554935,combined_2022
+bsa,point dx+40.0_dy+00.0,95,4.44184030714615,combined_2022
+bsa,point dx+40.0_dy+00.0,92,15.1139944307785,combined_2022
+bsa,point dx+40.0_dy+00.0,89,7.9710655725011,combined_2022
+bsa,point dx+40.0_dy+00.0,93,6.37966012951323,combined_2022
+bsa,point dx+40.0_dy+00.0,94,2.40197627329789,combined_2022
+bsa,point dx+40.0_dy+00.0,100,0.0981937184963063,combined_2022
+bsa,point dx+40.0_dy+00.0,91,2.31688055143991,combined_2022
+bsa,point dx+40.0_dy+00.0,90,1.19983338226457,combined_2022
+bsa,point dx+40.0_dy+00.0,86,0.608098876649412,combined_2022
+bsa,point dx+40.0_dy+00.0,103,9,combined_2022
+bsa,point dx+40.0_dy+00.0,99,0.324600460337723,combined_2022
+bsa,point dx+40.0_dy+00.0,104,0,combined_2022
+bsa,point dx+40.0_dy+00.0,107,0,combined_2022
+bsa,point dx+40.0_dy+00.0,98,0.0974942525813354,combined_2022
+bsa,point dx+40.0_dy+00.0,124,0,combined_2022
+bsa,point dx+40.0_dy+00.0,102,0.0493811850199095,combined_2022
+bsa,point dx+40.0_dy+00.0,101,0,combined_2022
+bsa,point dx+40.0_dy+00.0,97,0.000262763436903501,combined_2022
+bsa,point dx+40.0_dy+00.0,109,0,combined_2022
+bsa,point dx+40.0_dy+00.0,112,0.00684552548042703,combined_2022
+bsa,point dx+40.0_dy+00.0,105,0.151657519999237,combined_2022
+bsa,point dx+40.0_dy+00.0,114,0.00619169344004282,combined_2022
+bsa,point dx+40.0_dy+00.0,111,0.0446015544939787,combined_2022
+bsa,point dx+40.0_dy+00.0,108,0,combined_2022
+bsa,point dx+40.0_dy+00.0,106,0.00156208958334966,combined_2022
+bsa,point dx+40.0_dy+00.0,115,0,combined_2022
+bsa,point dx+40.0_dy+00.0,110,0,combined_2022
+bsa,point dx+40.0_dy+00.0,118,0,combined_2022
+bsa,point dx+40.0_dy+00.0,116,0,combined_2022
+bsa,point dx-20.0_dy+00.0,-1,2452953.34458582,combined_2022
+bsa,point dx-20.0_dy+00.0,46,73961.4136575215,combined_2022
+bsa,point dx-20.0_dy+00.0,48,53805.4886543421,combined_2022
+bsa,point dx-20.0_dy+00.0,63,1794.36978797861,combined_2022
+bsa,point dx-20.0_dy+00.0,49,43003.7890388211,combined_2022
+bsa,point dx-20.0_dy+00.0,51,30118.3143739852,combined_2022
+bsa,point dx-20.0_dy+00.0,50,34616.7829685059,combined_2022
+bsa,point dx-20.0_dy+00.0,45,89435.157208397,combined_2022
+bsa,point dx-20.0_dy+00.0,47,63479.6796550007,combined_2022
+bsa,point dx-20.0_dy+00.0,53,18592.3017330429,combined_2022
+bsa,point dx-20.0_dy+00.0,55,14478.7997082664,combined_2022
+bsa,point dx-20.0_dy+00.0,58,7633.75431431977,combined_2022
+bsa,point dx-20.0_dy+00.0,52,23302.2719456498,combined_2022
+bsa,point dx-20.0_dy+00.0,57,7716.54947057816,combined_2022
+bsa,point dx-20.0_dy+00.0,54,16399.12903126,combined_2022
+bsa,point dx-20.0_dy+00.0,56,10835.1814673804,combined_2022
+bsa,point dx-20.0_dy+00.0,59,4829.39166446074,combined_2022
+bsa,point dx-20.0_dy+00.0,68,498.083909701875,combined_2022
+bsa,point dx-20.0_dy+00.0,62,1907.01497904179,combined_2022
+bsa,point dx-20.0_dy+00.0,60,3725.04547091213,combined_2022
+bsa,point dx-20.0_dy+00.0,65,816.593959583452,combined_2022
+bsa,point dx-20.0_dy+00.0,66,641.991168575041,combined_2022
+bsa,point dx-20.0_dy+00.0,69,495.55489916445,combined_2022
+bsa,point dx-20.0_dy+00.0,67,570.133138343377,combined_2022
+bsa,point dx-20.0_dy+00.0,64,1115.17231596361,combined_2022
+bsa,point dx-20.0_dy+00.0,71,232.012300345522,combined_2022
+bsa,point dx-20.0_dy+00.0,61,2715.55591014615,combined_2022
+bsa,point dx-20.0_dy+00.0,76,104.849423503781,combined_2022
+bsa,point dx-20.0_dy+00.0,87,6.00746545774149,combined_2022
+bsa,point dx-20.0_dy+00.0,72,174.597186638986,combined_2022
+bsa,point dx-20.0_dy+00.0,70,489.744638871423,combined_2022
+bsa,point dx-20.0_dy+00.0,85,34.0114084939705,combined_2022
+bsa,point dx-20.0_dy+00.0,75,63.616514360417,combined_2022
+bsa,point dx-20.0_dy+00.0,74,113.84878480054,combined_2022
+bsa,point dx-20.0_dy+00.0,77,96.0744057953791,combined_2022
+bsa,point dx-20.0_dy+00.0,84,7.54039618083541,combined_2022
+bsa,point dx-20.0_dy+00.0,90,5.04061863978367,combined_2022
+bsa,point dx-20.0_dy+00.0,83,41.0800431406645,combined_2022
+bsa,point dx-20.0_dy+00.0,78,100.748182164693,combined_2022
+bsa,point dx-20.0_dy+00.0,73,132.48558225904,combined_2022
+bsa,point dx-20.0_dy+00.0,89,3.08964708677326,combined_2022
+bsa,point dx-20.0_dy+00.0,95,7.8262850918143,combined_2022
+bsa,point dx-20.0_dy+00.0,79,69.1017220162446,combined_2022
+bsa,point dx-20.0_dy+00.0,80,87.6436153584373,combined_2022
+bsa,point dx-20.0_dy+00.0,81,34.4257025145776,combined_2022
+bsa,point dx-20.0_dy+00.0,82,14.1562793359219,combined_2022
+bsa,point dx-20.0_dy+00.0,99,3.41965179775455,combined_2022
+bsa,point dx-20.0_dy+00.0,88,10.1845558000835,combined_2022
+bsa,point dx-20.0_dy+00.0,92,1.14748553501034,combined_2022
+bsa,point dx-20.0_dy+00.0,96,1.79625090282258,combined_2022
+bsa,point dx-20.0_dy+00.0,93,0.966264400167495,combined_2022
+bsa,point dx-20.0_dy+00.0,86,1.9375551890856,combined_2022
+bsa,point dx-20.0_dy+00.0,91,0.392294507858075,combined_2022
+bsa,point dx-20.0_dy+00.0,94,0.0217604795921866,combined_2022
+bsa,point dx-20.0_dy+00.0,104,0,combined_2022
+bsa,point dx-20.0_dy+00.0,107,0,combined_2022
+bsa,point dx-20.0_dy+00.0,98,0.0974942525813354,combined_2022
+bsa,point dx-20.0_dy+00.0,119,0,combined_2022
+bsa,point dx-20.0_dy+00.0,124,0,combined_2022
+bsa,point dx-20.0_dy+00.0,102,0.0493811850199095,combined_2022
+bsa,point dx-20.0_dy+00.0,101,0,combined_2022
+bsa,point dx-20.0_dy+00.0,97,0.000262763436903501,combined_2022
+bsa,point dx-20.0_dy+00.0,109,0,combined_2022
+bsa,point dx-20.0_dy+00.0,112,0.00684552548042703,combined_2022
+bsa,point dx-20.0_dy+00.0,100,0.0109659997552127,combined_2022
+bsa,point dx-20.0_dy+00.0,105,0.151657519999237,combined_2022
+bsa,point dx-20.0_dy+00.0,114,0.00619169344004282,combined_2022
+bsa,point dx-20.0_dy+00.0,111,0.0446015544939787,combined_2022
+bsa,point dx-20.0_dy+00.0,108,0,combined_2022
+bsa,point dx-20.0_dy+00.0,106,0.00156208958334966,combined_2022
+bsa,point dx-20.0_dy+00.0,115,0,combined_2022
+bsa,point dx-20.0_dy+00.0,103,0,combined_2022
+bsa,point dx-20.0_dy+00.0,110,0,combined_2022
+bsa,point dx-20.0_dy+00.0,118,0,combined_2022
+bsa,point dx-20.0_dy+00.0,116,0,combined_2022
+bsa,point dx+10.0_dy+30.0,-1,2452555.64016918,combined_2022
+bsa,point dx+10.0_dy+30.0,46,73799.5185298777,combined_2022
+bsa,point dx+10.0_dy+30.0,45,90426.2314231177,combined_2022
+bsa,point dx+10.0_dy+30.0,63,1972.46820057894,combined_2022
+bsa,point dx+10.0_dy+30.0,49,42578.4232779489,combined_2022
+bsa,point dx+10.0_dy+30.0,48,55009.4752598896,combined_2022
+bsa,point dx+10.0_dy+30.0,50,32993.5053294092,combined_2022
+bsa,point dx+10.0_dy+30.0,47,63298.6914146161,combined_2022
+bsa,point dx+10.0_dy+30.0,58,7152.99962430502,combined_2022
+bsa,point dx+10.0_dy+30.0,51,30378.2963529468,combined_2022
+bsa,point dx+10.0_dy+30.0,60,3635.21016036268,combined_2022
+bsa,point dx+10.0_dy+30.0,53,18339.2543963486,combined_2022
+bsa,point dx+10.0_dy+30.0,52,23099.6514979126,combined_2022
+bsa,point dx+10.0_dy+30.0,54,15681.7645852964,combined_2022
+bsa,point dx+10.0_dy+30.0,64,1281.44841866636,combined_2022
+bsa,point dx+10.0_dy+30.0,55,13636.8968992868,combined_2022
+bsa,point dx+10.0_dy+30.0,59,4589.90826428434,combined_2022
+bsa,point dx+10.0_dy+30.0,61,2975.66057070527,combined_2022
+bsa,point dx+10.0_dy+30.0,57,8986.76645716784,combined_2022
+bsa,point dx+10.0_dy+30.0,56,10380.3770897448,combined_2022
+bsa,point dx+10.0_dy+30.0,62,2580.58820189041,combined_2022
+bsa,point dx+10.0_dy+30.0,66,782.22004999747,combined_2022
+bsa,point dx+10.0_dy+30.0,67,687.863824588333,combined_2022
+bsa,point dx+10.0_dy+30.0,87,20.8431585087828,combined_2022
+bsa,point dx+10.0_dy+30.0,65,983.372982235037,combined_2022
+bsa,point dx+10.0_dy+30.0,70,423.54875559334,combined_2022
+bsa,point dx+10.0_dy+30.0,71,240.596878245122,combined_2022
+bsa,point dx+10.0_dy+30.0,69,571.066393337731,combined_2022
+bsa,point dx+10.0_dy+30.0,68,665.471652048877,combined_2022
+bsa,point dx+10.0_dy+30.0,72,214.531668086314,combined_2022
+bsa,point dx+10.0_dy+30.0,76,178.27021869504,combined_2022
+bsa,point dx+10.0_dy+30.0,88,26.0030129993453,combined_2022
+bsa,point dx+10.0_dy+30.0,77,100.537616915627,combined_2022
+bsa,point dx+10.0_dy+30.0,73,200.054270769901,combined_2022
+bsa,point dx+10.0_dy+30.0,78,112.443042492889,combined_2022
+bsa,point dx+10.0_dy+30.0,104,0.778435462842243,combined_2022
+bsa,point dx+10.0_dy+30.0,79,103.137616857266,combined_2022
+bsa,point dx+10.0_dy+30.0,90,7.96448516806893,combined_2022
+bsa,point dx+10.0_dy+30.0,74,175.693357941036,combined_2022
+bsa,point dx+10.0_dy+30.0,75,119.386087881747,combined_2022
+bsa,point dx+10.0_dy+30.0,89,10.4185154887003,combined_2022
+bsa,point dx+10.0_dy+30.0,82,17.8087814731503,combined_2022
+bsa,point dx+10.0_dy+30.0,94,6.6225978734819,combined_2022
+bsa,point dx+10.0_dy+30.0,83,88.451853459155,combined_2022
+bsa,point dx+10.0_dy+30.0,85,59.5990355061231,combined_2022
+bsa,point dx+10.0_dy+30.0,80,44.4649335554815,combined_2022
+bsa,point dx+10.0_dy+30.0,93,3.25285651768762,combined_2022
+bsa,point dx+10.0_dy+30.0,106,0.612895632672574,combined_2022
+bsa,point dx+10.0_dy+30.0,86,24.3290462317152,combined_2022
+bsa,point dx+10.0_dy+30.0,84,7.80518825358665,combined_2022
+bsa,point dx+10.0_dy+30.0,91,2.86057313626172,combined_2022
+bsa,point dx+10.0_dy+30.0,98,5.034963776145,combined_2022
+bsa,point dx+10.0_dy+30.0,92,2.42866215906461,combined_2022
+bsa,point dx+10.0_dy+30.0,81,22.9331584446952,combined_2022
+bsa,point dx+10.0_dy+30.0,100,3.29092482049376,combined_2022
+bsa,point dx+10.0_dy+30.0,95,3.73626379162413,combined_2022
+bsa,point dx+10.0_dy+30.0,96,1.79625090282258,combined_2022
+bsa,point dx+10.0_dy+30.0,105,6.56198444012801,combined_2022
+bsa,point dx+10.0_dy+30.0,99,0.324600460337723,combined_2022
+bsa,point dx+10.0_dy+30.0,107,0,combined_2022
+bsa,point dx+10.0_dy+30.0,119,0,combined_2022
+bsa,point dx+10.0_dy+30.0,124,0,combined_2022
+bsa,point dx+10.0_dy+30.0,102,0.0493811850199095,combined_2022
+bsa,point dx+10.0_dy+30.0,101,0,combined_2022
+bsa,point dx+10.0_dy+30.0,97,0.000262763436903501,combined_2022
+bsa,point dx+10.0_dy+30.0,109,0,combined_2022
+bsa,point dx+10.0_dy+30.0,112,0.00684552548042703,combined_2022
+bsa,point dx+10.0_dy+30.0,114,0.00619169344004282,combined_2022
+bsa,point dx+10.0_dy+30.0,111,0.0446015544939787,combined_2022
+bsa,point dx+10.0_dy+30.0,108,0,combined_2022
+bsa,point dx+10.0_dy+30.0,115,0,combined_2022
+bsa,point dx+10.0_dy+30.0,103,0,combined_2022
+bsa,point dx+10.0_dy+30.0,110,0,combined_2022
+bsa,point dx+10.0_dy+30.0,118,0,combined_2022
+bsa,point dx+10.0_dy+30.0,116,0,combined_2022
+bsa,point dx+10.0_dy-30.0,-1,2435417.03657335,combined_2022
+bsa,point dx+10.0_dy-30.0,47,65309.8332745354,combined_2022
+bsa,point dx+10.0_dy-30.0,49,43285.4023548421,combined_2022
+bsa,point dx+10.0_dy-30.0,63,2086.95617467646,combined_2022
+bsa,point dx+10.0_dy-30.0,46,75680.9810168564,combined_2022
+bsa,point dx+10.0_dy-30.0,52,24950.5734175736,combined_2022
+bsa,point dx+10.0_dy-30.0,48,55797.5143319042,combined_2022
+bsa,point dx+10.0_dy-30.0,55,14311.1235584933,combined_2022
+bsa,point dx+10.0_dy-30.0,51,31877.1527696385,combined_2022
+bsa,point dx+10.0_dy-30.0,54,16738.9848660906,combined_2022
+bsa,point dx+10.0_dy-30.0,45,88563.4619473585,combined_2022
+bsa,point dx+10.0_dy-30.0,58,7817.42875038489,combined_2022
+bsa,point dx+10.0_dy-30.0,61,3225.26670220238,combined_2022
+bsa,point dx+10.0_dy-30.0,50,35876.1953318058,combined_2022
+bsa,point dx+10.0_dy-30.0,76,138.903360784324,combined_2022
+bsa,point dx+10.0_dy-30.0,59,5828.4177967781,combined_2022
+bsa,point dx+10.0_dy-30.0,57,9564.23048621327,combined_2022
+bsa,point dx+10.0_dy-30.0,56,11573.4153983372,combined_2022
+bsa,point dx+10.0_dy-30.0,53,19994.9633939766,combined_2022
+bsa,point dx+10.0_dy-30.0,64,1150.36274746901,combined_2022
+bsa,point dx+10.0_dy-30.0,75,70.4471800463922,combined_2022
+bsa,point dx+10.0_dy-30.0,78,123.430234498472,combined_2022
+bsa,point dx+10.0_dy-30.0,66,681.182178110465,combined_2022
+bsa,point dx+10.0_dy-30.0,67,606.648155186227,combined_2022
+bsa,point dx+10.0_dy-30.0,68,518.233255913409,combined_2022
+bsa,point dx+10.0_dy-30.0,60,4052.75473715263,combined_2022
+bsa,point dx+10.0_dy-30.0,62,3317.26359419193,combined_2022
+bsa,point dx+10.0_dy-30.0,65,915.256472306988,combined_2022
+bsa,point dx+10.0_dy-30.0,71,216.403372085016,combined_2022
+bsa,point dx+10.0_dy-30.0,72,147.718482279341,combined_2022
+bsa,point dx+10.0_dy-30.0,69,477.114830275774,combined_2022
+bsa,point dx+10.0_dy-30.0,73,121.641040035022,combined_2022
+bsa,point dx+10.0_dy-30.0,107,5.05166537705034,combined_2022
+bsa,point dx+10.0_dy-30.0,74,118.727855656135,combined_2022
+bsa,point dx+10.0_dy-30.0,77,83.2773467583288,combined_2022
+bsa,point dx+10.0_dy-30.0,93,2.57366301275867,combined_2022
+bsa,point dx+10.0_dy-30.0,70,399.246789803207,combined_2022
+bsa,point dx+10.0_dy-30.0,82,16.1557187721477,combined_2022
+bsa,point dx+10.0_dy-30.0,95,13.6087556892444,combined_2022
+bsa,point dx+10.0_dy-30.0,88,8.96168191436526,combined_2022
+bsa,point dx+10.0_dy-30.0,86,1.72492062861685,combined_2022
+bsa,point dx+10.0_dy-30.0,79,35.8941292639138,combined_2022
+bsa,point dx+10.0_dy-30.0,80,34.6279114144134,combined_2022
+bsa,point dx+10.0_dy-30.0,91,1.88183781347768,combined_2022
+bsa,point dx+10.0_dy-30.0,87,9.92079689716411,combined_2022
+bsa,point dx+10.0_dy-30.0,90,3.96653844996457,combined_2022
+bsa,point dx+10.0_dy-30.0,81,15.3168771829439,combined_2022
+bsa,point dx+10.0_dy-30.0,99,1.4371902457341,combined_2022
+bsa,point dx+10.0_dy-30.0,94,1.14300511478532,combined_2022
+bsa,point dx+10.0_dy-30.0,83,33.7728757951535,combined_2022
+bsa,point dx+10.0_dy-30.0,92,2.49661153106228,combined_2022
+bsa,point dx+10.0_dy-30.0,85,24.4923995620707,combined_2022
+bsa,point dx+10.0_dy-30.0,84,8.52640671842161,combined_2022
+bsa,point dx+10.0_dy-30.0,96,5.47552713645231,combined_2022
+bsa,point dx+10.0_dy-30.0,104,1.38244358714627,combined_2022
+bsa,point dx+10.0_dy-30.0,89,2.23255991649223,combined_2022
+bsa,point dx+10.0_dy-30.0,103,10.4377438450155,combined_2022
+bsa,point dx+10.0_dy-30.0,98,0.0974942525813354,combined_2022
+bsa,point dx+10.0_dy-30.0,119,0,combined_2022
+bsa,point dx+10.0_dy-30.0,124,0,combined_2022
+bsa,point dx+10.0_dy-30.0,102,0.0493811850199095,combined_2022
+bsa,point dx+10.0_dy-30.0,101,0,combined_2022
+bsa,point dx+10.0_dy-30.0,97,0.000262763436903501,combined_2022
+bsa,point dx+10.0_dy-30.0,109,0,combined_2022
+bsa,point dx+10.0_dy-30.0,112,0.00684552548042703,combined_2022
+bsa,point dx+10.0_dy-30.0,100,0.0109659997552127,combined_2022
+bsa,point dx+10.0_dy-30.0,105,0.151657519999237,combined_2022
+bsa,point dx+10.0_dy-30.0,114,0.00619169344004282,combined_2022
+bsa,point dx+10.0_dy-30.0,111,0.0446015544939787,combined_2022
+bsa,point dx+10.0_dy-30.0,108,0,combined_2022
+bsa,point dx+10.0_dy-30.0,106,0.00156208958334966,combined_2022
+bsa,point dx+10.0_dy-30.0,115,0,combined_2022
+bsa,point dx+10.0_dy-30.0,110,0,combined_2022
+bsa,point dx+10.0_dy-30.0,118,0,combined_2022
+bsa,point dx+10.0_dy-30.0,116,0,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,-1,2455719.71515694,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,47,69188.0474836772,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,62,2108.20126188953,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,46,77332.1830678333,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,51,29360.2722526678,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,57,7372.9625777865,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,48,58302.9900808476,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,45,81713.7638419031,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,50,35525.5855419287,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,63,1260.56697092801,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,53,17595.7778483892,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,58,6685.68610553196,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,49,45232.338117641,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,64,1117.87661163489,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,55,12543.2183960361,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,56,9158.50955102511,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,52,22346.6906189318,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,54,13924.2718669279,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,74,168.957544459994,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,73,128.137073525403,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,59,3841.17593207043,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,60,3200.28975207254,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,61,2584.49841346599,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,72,212.027392845009,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,65,746.496695073871,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,69,437.553150215711,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,67,802.773653161948,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,87,17.6574082569845,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,70,336.195086655484,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,76,165.397759605017,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,66,723.21371493852,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,75,110.548525901247,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,78,147.040851275182,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,71,244.492552214007,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,81,54.9991959359168,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,68,441.011050324943,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,92,3.8469365776018,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,100,11.6938857698688,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,80,46.8775462161266,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,86,12.5374154236723,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,114,0.467469003881891,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,116,1.10709569062042,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,85,16.0728586090863,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,77,110.468586117989,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,83,55.1346192288382,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,84,21.6620122487446,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,79,48.3872877725817,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,82,36.6792614958225,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,93,7.25678778366994,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,91,4.31817307958855,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,97,0.436381587651063,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,99,15.6533521962002,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,96,3.77871245484303,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,95,5.70600874255337,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,102,0.929487264591019,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,90,3.96159397328535,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,88,19.9357156112497,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,89,0.64178721164184,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,94,0.0217604795921866,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,104,0,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,107,0,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,98,0.0974942525813354,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,119,0,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,124,0,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,101,0,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,109,0,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,112,0.00684552548042703,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,105,0.151657519999237,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,111,0.0446015544939787,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,108,0,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,106,0.00156208958334966,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,115,0,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,103,0,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,110,0,combined_2022
+bsa,bilinear dx+10.0_dy+00.0,118,0,combined_2022
+bsa,facade dx+10.0_dy+00.0,-1,2379154.63085001,combined_2022
+bsa,facade dx+10.0_dy+00.0,48,60116.2771772343,combined_2022
+bsa,facade dx+10.0_dy+00.0,47,67528.1479052848,combined_2022
+bsa,facade dx+10.0_dy+00.0,63,2597.76904994129,combined_2022
+bsa,facade dx+10.0_dy+00.0,46,77822.2345679474,combined_2022
+bsa,facade dx+10.0_dy+00.0,55,17342.1828593876,combined_2022
+bsa,facade dx+10.0_dy+00.0,49,49824.9414069786,combined_2022
+bsa,facade dx+10.0_dy+00.0,66,1080.83543359877,combined_2022
+bsa,facade dx+10.0_dy+00.0,50,41569.2765565911,combined_2022
+bsa,facade dx+10.0_dy+00.0,51,37393.929449566,combined_2022
+bsa,facade dx+10.0_dy+00.0,54,21068.5064035966,combined_2022
+bsa,facade dx+10.0_dy+00.0,53,23329.0892319733,combined_2022
+bsa,facade dx+10.0_dy+00.0,45,90637.4987559489,combined_2022
+bsa,facade dx+10.0_dy+00.0,58,9244.3176503416,combined_2022
+bsa,facade dx+10.0_dy+00.0,52,30451.6773010983,combined_2022
+bsa,facade dx+10.0_dy+00.0,57,10909.7542726315,combined_2022
+bsa,facade dx+10.0_dy+00.0,56,14002.3325341979,combined_2022
+bsa,facade dx+10.0_dy+00.0,59,6398.65126037768,combined_2022
+bsa,facade dx+10.0_dy+00.0,60,4893.32637907424,combined_2022
+bsa,facade dx+10.0_dy+00.0,75,143.551479716681,combined_2022
+bsa,facade dx+10.0_dy+00.0,78,131.648292960539,combined_2022
+bsa,facade dx+10.0_dy+00.0,61,3907.58542193962,combined_2022
+bsa,facade dx+10.0_dy+00.0,67,834.529484720622,combined_2022
+bsa,facade dx+10.0_dy+00.0,64,1551.06216112749,combined_2022
+bsa,facade dx+10.0_dy+00.0,62,3442.21999363202,combined_2022
+bsa,facade dx+10.0_dy+00.0,65,1474.81975712841,combined_2022
+bsa,facade dx+10.0_dy+00.0,68,801.430467447621,combined_2022
+bsa,facade dx+10.0_dy+00.0,76,279.85867220894,combined_2022
+bsa,facade dx+10.0_dy+00.0,70,605.780842974722,combined_2022
+bsa,facade dx+10.0_dy+00.0,87,24.3523091529342,combined_2022
+bsa,facade dx+10.0_dy+00.0,69,926.125733418847,combined_2022
+bsa,facade dx+10.0_dy+00.0,72,238.560965032705,combined_2022
+bsa,facade dx+10.0_dy+00.0,71,311.31728770797,combined_2022
+bsa,facade dx+10.0_dy+00.0,85,66.0440555827884,combined_2022
+bsa,facade dx+10.0_dy+00.0,73,283.884455162384,combined_2022
+bsa,facade dx+10.0_dy+00.0,107,2.68291977011358,combined_2022
+bsa,facade dx+10.0_dy+00.0,77,131.608558671788,combined_2022
+bsa,facade dx+10.0_dy+00.0,84,54.615792928047,combined_2022
+bsa,facade dx+10.0_dy+00.0,74,210.358477863708,combined_2022
+bsa,facade dx+10.0_dy+00.0,81,50.0779488344913,combined_2022
+bsa,facade dx+10.0_dy+00.0,89,11.2575587750741,combined_2022
+bsa,facade dx+10.0_dy+00.0,82,37.1782082212279,combined_2022
+bsa,facade dx+10.0_dy+00.0,119,1.56837300106227,combined_2022
+bsa,facade dx+10.0_dy+00.0,95,5.45840098080043,combined_2022
+bsa,facade dx+10.0_dy+00.0,79,93.0298669963127,combined_2022
+bsa,facade dx+10.0_dy+00.0,94,1.98068085517662,combined_2022
+bsa,facade dx+10.0_dy+00.0,83,78.7580661818635,combined_2022
+bsa,facade dx+10.0_dy+00.0,90,6.15576911917577,combined_2022
+bsa,facade dx+10.0_dy+00.0,88,50.1225145217235,combined_2022
+bsa,facade dx+10.0_dy+00.0,80,85.2335445792755,combined_2022
+bsa,facade dx+10.0_dy+00.0,96,8.10363815549349,combined_2022
+bsa,facade dx+10.0_dy+00.0,86,10.7327804351071,combined_2022
+bsa,facade dx+10.0_dy+00.0,98,0.533613076795495,combined_2022
+bsa,facade dx+10.0_dy+00.0,99,3.41965179775455,combined_2022
+bsa,facade dx+10.0_dy+00.0,103,9.88010607957111,combined_2022
+bsa,facade dx+10.0_dy+00.0,92,9.51995901766473,combined_2022
+bsa,facade dx+10.0_dy+00.0,91,11.4475143914068,combined_2022
+bsa,facade dx+10.0_dy+00.0,100,14.2271279502213,combined_2022
+bsa,facade dx+10.0_dy+00.0,93,2.63799977406882,combined_2022
+bsa,facade dx+10.0_dy+00.0,104,0,combined_2022
+bsa,facade dx+10.0_dy+00.0,124,0,combined_2022
+bsa,facade dx+10.0_dy+00.0,102,0.0493811850199095,combined_2022
+bsa,facade dx+10.0_dy+00.0,101,0,combined_2022
+bsa,facade dx+10.0_dy+00.0,97,0.000262763436903501,combined_2022
+bsa,facade dx+10.0_dy+00.0,109,0,combined_2022
+bsa,facade dx+10.0_dy+00.0,112,0.00684552548042703,combined_2022
+bsa,facade dx+10.0_dy+00.0,105,0.151657519999237,combined_2022
+bsa,facade dx+10.0_dy+00.0,114,0.00619169344004282,combined_2022
+bsa,facade dx+10.0_dy+00.0,111,0.0446015544939787,combined_2022
+bsa,facade dx+10.0_dy+00.0,108,0,combined_2022
+bsa,facade dx+10.0_dy+00.0,106,0.00156208958334966,combined_2022
+bsa,facade dx+10.0_dy+00.0,115,0,combined_2022
+bsa,facade dx+10.0_dy+00.0,110,0,combined_2022
+bsa,facade dx+10.0_dy+00.0,118,0,combined_2022
+bsa,facade dx+10.0_dy+00.0,116,0,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,-1,2474149.23208616,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,48,54158.5004726498,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,47,65551.588817253,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,63,1448.05406685507,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,46,74738.1112384111,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,49,41361.9789055003,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,50,31815.9578723542,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,51,27197.1826941159,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,45,91328.2717731063,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,58,5660.99965812172,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,55,11511.1651881128,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,57,6811.72167372273,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,64,903.662188306236,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,54,13505.1629543875,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,56,8836.01203443323,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,53,16050.9323437266,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,52,20839.0981526303,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,75,57.3192513971505,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,72,163.463581900154,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,59,3962.23300636131,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,61,2194.27902362016,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,87,12.3617607612262,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,60,2897.80463941274,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,62,1848.62437778436,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,65,666.873349070601,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,67,485.312149403177,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,70,287.840443969553,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,76,148.364401541502,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,68,489.352114458631,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,66,572.164979449067,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,69,663.738694437266,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,85,31.6673001556029,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,74,119.053871505824,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,71,182.787882935166,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,73,148.965763086296,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,78,106.676441701044,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,77,86.0607265378576,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,82,10.4398945033869,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,81,25.9972358690871,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,83,61.8657818275766,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,90,3.68421618874859,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,88,13.0373218310355,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,80,50.0854515084079,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,79,55.9065416247939,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,89,2.65515703112119,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,91,5.3886268976406,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,84,15.2537414931689,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,95,2.85176290693294,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,98,0.455943948339176,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,86,5.63810795542534,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,99,1.13668989150254,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,103,9.88010607957111,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,92,1.03858468977796,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,96,4.40717156741386,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,100,14.2161619504661,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,93,2.37851211464638,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,94,0.00668017467938969,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,104,0,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,107,0,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,119,0,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,124,0,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,102,0.0490562045194638,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,101,0,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,97,0.000262763436903501,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,109,0,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,112,0.00684552548042703,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,105,0,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,108,0,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,106,0.00156208958334966,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,115,0,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,110,0,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,118,0,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,116,0,combined_2022
+bsa,unc_all dx+10.0_dy+00.0,111,0.0427040187241381,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,-1,2473219.10462144,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,48,54400.5260747763,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,47,65150.1961591565,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,63,1485.68975181649,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,46,74876.8007099579,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,49,41166.9865278655,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,50,31932.5523604505,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,51,28520.7469252591,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,45,91397.8698431529,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,58,5660.46196972903,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,55,11306.0374723728,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,57,6832.89670804965,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,64,921.15866655391,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,54,13440.6172222382,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,56,8789.093891376,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,53,16033.343661013,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,52,20640.8117106617,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,75,60.0825708770396,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,72,174.694424436961,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,59,3846.96235414165,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,61,2254.03679794594,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,60,2993.22213587929,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,62,1885.560325347,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,65,676.328813674783,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,87,9.906838452478,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,67,505.496217188817,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,76,158.165707174954,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,68,489.751671649076,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,66,559.305782784518,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,69,640.188818547282,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,85,31.7061795999551,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,74,119.937220008864,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,73,136.018944465433,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,71,190.291722835021,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,78,107.733485107808,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,70,293.807695842711,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,77,88.3606971164576,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,82,10.4789023721947,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,81,26.0799696993962,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,83,55.6782140884307,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,90,3.79883712612437,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,88,13.0427719348282,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,80,50.1521932121806,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,79,57.2488191991609,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,89,2.65549986118028,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,91,5.80234404982392,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,84,15.4630741455581,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,95,2.85176290693294,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,98,0.455943948339176,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,86,5.66299859120641,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,99,1.13668989150254,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,103,9.88010607957111,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,92,1.04989470824012,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,96,4.40717156741386,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,100,14.2161619504661,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,93,2.37851211464638,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,94,0.00702300473847738,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,104,0,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,107,0,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,119,0,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,124,0,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,102,0.0490562045194638,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,101,0,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,97,0.000262763436903501,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,109,0,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,112,0.00684552548042703,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,105,0,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,108,0,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,106,0.00156208958334966,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,115,0,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,110,0,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,118,0,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,116,0,combined_2022
+bsa,unc_size dx+10.0_dy+00.0,111,0.0427040187241381,combined_2022
+bsa,regavg dx+10.0_dy+00.0,-1,2423686.79816388,combined_2022
+bsa,regavg dx+10.0_dy+00.0,46,81863.2236393329,combined_2022
+bsa,regavg dx+10.0_dy+00.0,48,61820.4205245253,combined_2022
+bsa,regavg dx+10.0_dy+00.0,61,3101.4137473511,combined_2022
+bsa,regavg dx+10.0_dy+00.0,51,31306.4913152783,combined_2022
+bsa,regavg dx+10.0_dy+00.0,55,13378.9581538321,combined_2022
+bsa,regavg dx+10.0_dy+00.0,45,80794.0959843159,combined_2022
+bsa,regavg dx+10.0_dy+00.0,62,2375.79675393734,combined_2022
+bsa,regavg dx+10.0_dy+00.0,50,39165.0468458414,combined_2022
+bsa,regavg dx+10.0_dy+00.0,54,16325.4998445662,combined_2022
+bsa,regavg dx+10.0_dy+00.0,58,7144.86950928967,combined_2022
+bsa,regavg dx+10.0_dy+00.0,52,25302.2674418178,combined_2022
+bsa,regavg dx+10.0_dy+00.0,67,672.551504527429,combined_2022
+bsa,regavg dx+10.0_dy+00.0,70,327.162267650597,combined_2022
+bsa,regavg dx+10.0_dy+00.0,56,10674.2149660673,combined_2022
+bsa,regavg dx+10.0_dy+00.0,49,48561.2994517075,combined_2022
+bsa,regavg dx+10.0_dy+00.0,57,8194.50883558513,combined_2022
+bsa,regavg dx+10.0_dy+00.0,47,71385.5972125735,combined_2022
+bsa,regavg dx+10.0_dy+00.0,53,19243.7788015422,combined_2022
+bsa,regavg dx+10.0_dy+00.0,74,145.8320525226,combined_2022
+bsa,regavg dx+10.0_dy+00.0,72,270.284772545855,combined_2022
+bsa,regavg dx+10.0_dy+00.0,59,4539.90238217313,combined_2022
+bsa,regavg dx+10.0_dy+00.0,60,3543.60981665394,combined_2022
+bsa,regavg dx+10.0_dy+00.0,63,1614.58656071785,combined_2022
+bsa,regavg dx+10.0_dy+00.0,80,46.5875806782704,combined_2022
+bsa,regavg dx+10.0_dy+00.0,64,1292.5728295235,combined_2022
+bsa,regavg dx+10.0_dy+00.0,69,533.280638237093,combined_2022
+bsa,regavg dx+10.0_dy+00.0,65,1212.7372247663,combined_2022
+bsa,regavg dx+10.0_dy+00.0,87,5.65116906921647,combined_2022
+bsa,regavg dx+10.0_dy+00.0,66,753.903699050389,combined_2022
+bsa,regavg dx+10.0_dy+00.0,71,279.919004120703,combined_2022
+bsa,regavg dx+10.0_dy+00.0,76,149.986995106052,combined_2022
+bsa,regavg dx+10.0_dy+00.0,75,165.599412627302,combined_2022
+bsa,regavg dx+10.0_dy+00.0,82,40.3230815935426,combined_2022
+bsa,regavg dx+10.0_dy+00.0,79,67.8209824840819,combined_2022
+bsa,regavg dx+10.0_dy+00.0,68,564.211969421835,combined_2022
+bsa,regavg dx+10.0_dy+00.0,95,15.699654606966,combined_2022
+bsa,regavg dx+10.0_dy+00.0,97,2.36900837037366,combined_2022
+bsa,regavg dx+10.0_dy+00.0,100,11.6938857698688,combined_2022
+bsa,regavg dx+10.0_dy+00.0,77,129.781887179485,combined_2022
+bsa,regavg dx+10.0_dy+00.0,83,62.4285428316232,combined_2022
+bsa,regavg dx+10.0_dy+00.0,78,166.101965915072,combined_2022
+bsa,regavg dx+10.0_dy+00.0,73,154.261327649581,combined_2022
+bsa,regavg dx+10.0_dy+00.0,113,1.56837300106227,combined_2022
+bsa,regavg dx+10.0_dy+00.0,86,38.6874159498224,combined_2022
+bsa,regavg dx+10.0_dy+00.0,88,22.4573461777542,combined_2022
+bsa,regavg dx+10.0_dy+00.0,81,34.8743842787623,combined_2022
+bsa,regavg dx+10.0_dy+00.0,96,1.02514085876553,combined_2022
+bsa,regavg dx+10.0_dy+00.0,92,1.38471970097245,combined_2022
+bsa,regavg dx+10.0_dy+00.0,91,6.75804563782435,combined_2022
+bsa,regavg dx+10.0_dy+00.0,93,3.91881829469367,combined_2022
+bsa,regavg dx+10.0_dy+00.0,98,9.00285454525276,combined_2022
+bsa,regavg dx+10.0_dy+00.0,94,5.02271202848786,combined_2022
+bsa,regavg dx+10.0_dy+00.0,99,1.20470653990883,combined_2022
+bsa,regavg dx+10.0_dy+00.0,85,14.0268397043164,combined_2022
+bsa,regavg dx+10.0_dy+00.0,84,31.8795134535564,combined_2022
+bsa,regavg dx+10.0_dy+00.0,90,3.08402313864048,combined_2022
+bsa,regavg dx+10.0_dy+00.0,89,10.7034598831602,combined_2022
+bsa,regavg dx+10.0_dy+00.0,104,0,combined_2022
+bsa,regavg dx+10.0_dy+00.0,107,0,combined_2022
+bsa,regavg dx+10.0_dy+00.0,119,0,combined_2022
+bsa,regavg dx+10.0_dy+00.0,124,0,combined_2022
+bsa,regavg dx+10.0_dy+00.0,102,0.0493811850199095,combined_2022
+bsa,regavg dx+10.0_dy+00.0,101,0,combined_2022
+bsa,regavg dx+10.0_dy+00.0,109,0,combined_2022
+bsa,regavg dx+10.0_dy+00.0,112,0.00684552548042703,combined_2022
+bsa,regavg dx+10.0_dy+00.0,105,0.151657519999237,combined_2022
+bsa,regavg dx+10.0_dy+00.0,114,0.00619169344004282,combined_2022
+bsa,regavg dx+10.0_dy+00.0,111,0.0446015544939787,combined_2022
+bsa,regavg dx+10.0_dy+00.0,108,0,combined_2022
+bsa,regavg dx+10.0_dy+00.0,106,0.00156208958334966,combined_2022
+bsa,regavg dx+10.0_dy+00.0,115,0,combined_2022
+bsa,regavg dx+10.0_dy+00.0,103,0,combined_2022
+bsa,regavg dx+10.0_dy+00.0,110,0,combined_2022
+bsa,regavg dx+10.0_dy+00.0,118,0,combined_2022
+bsa,regavg dx+10.0_dy+00.0,116,0,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,-1,2475469.60604934,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,48,54383.9104384922,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,47,64671.2914434488,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,63,1341.68434680346,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,46,75237.6831451109,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,49,40707.9950087311,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,50,31857.8957392719,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,51,27235.9393840719,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,45,91670.5872293173,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,58,5805.87550988795,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,55,11455.3238032993,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,54,13197.0179225484,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,53,15846.0863627062,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,75,69.4367132286824,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,52,20445.9475386358,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,56,8767.32412415748,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,61,2244.93121354502,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,57,6948.58456559667,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,64,951.843241464051,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,60,2881.92269949862,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,62,1842.28461564413,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,65,655.409927717427,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,59,3795.19069932085,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,87,10.8281597277461,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,76,164.173196625144,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,68,459.802821016526,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,67,507.396266139093,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,69,637.501528625126,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,66,584.320335083445,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,85,32.3425107248608,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,72,171.96600973646,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,74,122.98321426122,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,73,136.578691467771,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,71,189.761806502335,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,70,307.352209526721,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,77,87.0429043803559,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,82,14.7861028859332,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,78,104.014228087957,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,81,27.5324676317775,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,83,58.6237749576002,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,90,5.37722545618535,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,88,13.0450772515893,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,80,40.5053296229643,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,79,51.5978986860598,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,91,8.93699814589238,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,84,15.8544111326298,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,98,0.533613076795495,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,99,1.4371902457341,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,95,2.85615771205302,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,103,9.88010607957111,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,86,3.74379081549738,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,92,1.14748553501034,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,96,3.44739838079129,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,100,14.2271279502213,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,89,2.7119781073834,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,93,2.63799977406882,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,94,0.0217604795921866,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,104,0,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,107,0,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,119,0,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,124,0,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,102,0.0493811850199095,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,101,0,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,97,0.000262763436903501,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,109,0,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,112,0.00684552548042703,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,105,0.151657519999237,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,114,0.00619169344004282,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,111,0.0446015544939787,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,108,0,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,106,0.00156208958334966,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,115,0,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,110,0,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,118,0,combined_2022
+bsa,mf4 dx+10.0_dy+00.0,116,0,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,-1,2474348.45943728,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,48,54277.6361454371,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,47,64657.6719849732,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,63,1339.50134546925,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,46,75494.9096108247,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,49,40710.9964676707,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,50,32052.1990697164,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,51,27409.0965738406,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,45,92034.5262691017,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,58,5798.63145589932,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,55,11587.0074549506,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,54,13218.526542124,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,53,15897.7726140527,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,75,68.5414179639689,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,52,20366.8125119693,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,56,8816.03640010588,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,61,2261.07673677614,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,57,6958.21635928837,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,64,945.594782608206,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,60,2862.92631455583,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,62,1855.39773790073,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,65,639.361515716105,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,59,3839.53792575095,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,87,10.8173271571125,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,76,154.945101922492,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,68,473.65031711186,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,67,510.884772990097,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,69,641.021137997877,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,66,605.827464396035,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,85,32.3425107248608,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,72,167.584634795275,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,74,127.707400802993,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,73,146.410454409054,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,71,193.143240152927,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,70,310.825987875373,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,77,84.6801322358008,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,82,14.7861028859332,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,78,101.752725182806,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,81,27.5324676317775,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,83,59.9989369395462,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,90,5.37722545618535,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,88,13.0450772515893,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,80,46.120644423378,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,79,44.3283187919799,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,91,8.93699814589238,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,84,14.935635790312,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,98,0.533613076795495,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,99,1.4371902457341,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,95,2.85615771205302,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,103,9.88010607957111,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,86,3.50178007479541,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,92,1.14748553501034,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,96,2.69300959470114,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,100,14.2271279502213,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,89,2.7119781073834,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,93,2.63799977406882,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,94,0.0217604795921866,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,104,0,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,107,0,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,119,0,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,124,0,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,102,0.0493811850199095,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,101,0,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,97,0.000262763436903501,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,109,0,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,112,0.00684552548042703,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,105,0.151657519999237,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,114,0.00619169344004282,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,111,0.0446015544939787,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,108,0,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,106,0.00156208958334966,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,115,0,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,110,0,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,118,0,combined_2022
+bsa,mf10 dx+10.0_dy+00.0,116,0,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,49,39953.9751071089,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,-1,2479898.5588208,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,48,54371.8619019392,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,47,68793.0427796775,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,63,1058.37498288134,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,46,76063.3175963012,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,50,30912.5919471385,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,51,26417.2196499279,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,45,91282.0489499037,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,58,5140.20111547586,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,55,10098.7019184825,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,54,12754.4623952186,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,53,15546.1479746544,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,75,52.2116725969745,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,52,20192.5235327405,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,56,8392.68770724538,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,61,1895.53952314705,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,57,6561.60427185542,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,64,677.207273895573,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,60,2433.14551024409,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,62,1666.20898257785,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,65,502.101971686521,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,59,3416.07632942574,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,87,10.4783518529428,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,76,175.589787749756,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,68,354.314088384329,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,67,488.578410553795,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,69,801.804206359246,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,66,346.235736589278,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,85,42.7275014814786,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,72,120.131759686335,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,74,107.768157715024,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,73,115.473208076298,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,71,123.837382337783,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,70,206.96959463577,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,77,26.1242451512148,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,82,12.3750412461128,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,78,22.9983787999759,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,81,25.5133200023418,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,83,54.4202676407495,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,90,4.9559357369112,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,88,5.8469815709406,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,80,31.7779831298134,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,79,56.0226995981589,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,91,8.54470363803431,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,84,15.6855231179273,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,98,0.436118824214159,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,99,1.11258978539638,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,95,2.15110051839532,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,103,9.88010607957111,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,86,3.47754325525015,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,92,0.546732624135471,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,96,4.23229461764663,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,100,14.2161619504661,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,89,2.38666666666667,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,93,2.57550570062523,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,94,0,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,104,0,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,107,0,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,119,0,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,124,0,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,102,0,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,101,0,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,97,0,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,109,0,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,112,0,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,105,0,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,111,0,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,108,0,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,106,0,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,115,0,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,110,0,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,118,0,combined_2022
+bsa,fbnear dx+10.0_dy+00.0,116,0,combined_2022

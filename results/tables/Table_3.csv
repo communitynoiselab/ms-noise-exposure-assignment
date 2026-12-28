@@ -1,0 +1,8 @@
+Assignment,Highly annoyed residents,Highly sleep-disturbed residents,IHD cases,CVD deaths,DALYs,"DALYs per 100,000"
+"(a) Published Mississippi row (NTNEM input, band midpoints)","66,300","17,300",62.0,29.0,"1,375",46.1
+"(b) Block-group area share, NTNEM bands at midpoints","65,068","16,998",61.2,28.6,"1,352",45.3
+"(c) Block-group area share, exact 1 dB levels","62,794","14,807",51.5,24.1,"1,231",41.3
+"(d) BSA point, exact 1 dB levels","51,700","10,498",23.1,10.8,850,28.5
+"(e) BSA point, NTNEM bands at midpoints","54,001","13,042",32.6,15.3,974,32.7
+"(d) BSA facade, exact 1 dB levels","64,603","13,958",37.3,17.5,"1,135",38.1
+(d) range over 19 BSA versions,"50,769 to 64,603","10,149 to 13,958",21.0 to 37.3,9.9 to 17.5,"820 to 1,135",27.5 to 38.1
